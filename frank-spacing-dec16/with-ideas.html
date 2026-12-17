@@ -1065,5 +1065,25 @@ document.getElementById("payBtn").addEventListener("click", function(){
 });
 renderCart();
 </script>
+<style id="spacing-fix-edge">
+/* Restore the phone side inset on the strip, and keep ribbon phrases on one line. */
+@media (max-width: 720px) {
+  .strip-in { padding: 14px 16px !important; }
+}
+@media (min-width: 721px) {
+  .ribbon-in > span { white-space: nowrap !important; }
+}
+@media (min-width: 721px) and (max-width: 820px) {
+  .ribbon-in {
+    display: grid !important;
+    grid-template-columns: repeat(3, max-content) !important;
+    justify-content: center !important;
+    justify-items: center !important;
+    column-gap: 28px !important;
+    row-gap: 8px !important;
+  }
+  .ribbon-in > span { white-space: nowrap !important; }
+}
+</style>
 </body>
 </html>
