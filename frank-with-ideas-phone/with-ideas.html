@@ -1,0 +1,1171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Fridays With Frank</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme:light;
+    --bg:#faf7f0; --surface:#f3efe4; --surface2:#eae4d3; --card:#ffffff;
+    --ink:#171a17; --ink-soft:#4b554c; --line:#ddd7c5;
+    --navy:#131713; --navy2:#0b0e0b; --red:#b4232a; --red-dark:#8f1a20;
+    --olive:#51622c; --olive-dark:#3e4c21; --olive-soft:#e7ebda;
+    --gold:#51622c; --gold-soft:#e7ebda; --blue:#3e4c21;
+    --hero-accent:#d7e0b0;
+    --shadow:0 10px 28px rgba(23,26,23,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:clip}
+  body{margin:0;font-family:"Barlow",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:18px;line-height:1.55;overflow-x:clip}
+  img,svg,video{max-width:100%}
+  h1,h2,h3,.cond{font-family:"Barlow Condensed","Barlow",sans-serif;letter-spacing:.01em}
+  a{color:var(--blue)}
+  button,[role="button"],select,summary,input,textarea{font:inherit}
+  button,a.btn{min-height:48px}
+  a,button{-webkit-tap-highlight-color:transparent}
+  :focus-visible{outline:3px solid var(--olive);outline-offset:2px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px;width:100%}
+  section{padding:64px 0}
+  .sec-head{max-width:720px;margin-bottom:30px}
+  .sec-head h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 10px;text-transform:uppercase;overflow-wrap:break-word}
+  .sec-head p{color:var(--ink-soft);margin:0;font-size:19px}
+  .tag{display:inline-block;font-family:"Barlow Condensed";font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--red);margin-bottom:10px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  .nav-in{display:flex;align-items:center;gap:18px;max-width:1180px;margin:0 auto;padding:10px 20px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;margin-right:auto;min-width:0;min-height:48px}
+  .brand .shield{width:40px;height:44px;flex:none}
+  .brand b{font-family:"Barlow Condensed";font-size:23px;letter-spacing:.04em;text-transform:uppercase;line-height:1}
+  .brand small{display:block;font-family:"Barlow";font-size:12.5px;color:#c8d6e2;letter-spacing:.02em}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{color:#e7eef4;text-decoration:none;font-weight:600;font-size:16.5px;padding:12px 14px;border-radius:6px;min-height:48px;display:inline-flex;align-items:center}
+  .nav-links a:hover{background:rgba(255,255,255,.12)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;border-radius:8px;padding:14px 22px;border:2px solid transparent;cursor:pointer;font-size:17px;text-align:center;min-height:52px}
+  .btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-dark)}
+  .btn-gold{background:var(--olive);color:#fff}.btn-gold:hover{background:var(--olive-dark)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-outline{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-sm{padding:12px 16px;font-size:16px;min-height:48px}
+
+  .hero{position:relative;color:#fff;background:var(--navy2);overflow:hidden}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
+  .hero .scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,12,9,.88) 0%,rgba(9,12,9,.72) 46%,rgba(9,12,9,.28) 78%,rgba(9,12,9,.15) 100%)}
+  .hero-in{position:relative;padding:84px 0 20px;max-width:640px}
+  .hero .hello{font-family:"Barlow Condensed";font-weight:700;letter-spacing:.22em;font-size:17px;color:var(--hero-accent);text-transform:uppercase;margin:0 0 8px}
+  .hero h1{font-size:clamp(44px,9vw,92px);line-height:.95;margin:0 0 6px;text-transform:uppercase;font-weight:700;overflow-wrap:break-word}
+  .hero h1 span{color:var(--hero-accent)}
+  .hero .sub{font-size:clamp(18px,2.6vw,23px);color:#e8eef4;margin:14px 0 0;max-width:560px}
+  .hero .sub strong{color:#fff}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .hero-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-weight:600;font-size:15.5px;line-height:1.35;color:#dbe6ef}
+  .hero-facts b{color:#fff;font-family:"Barlow Condensed";font-size:21px;display:block;letter-spacing:.03em;line-height:1.3}
+
+  .strip{background:var(--surface);border-bottom:1px solid var(--line)}
+  .strip-in{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:20px 0}
+  .strip .item{display:flex;gap:11px;align-items:flex-start;min-width:0}
+  .strip .ic{flex:none;width:38px;height:38px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;font-size:16px}
+  .strip b{display:block;font-size:15.5px;line-height:1.3}
+  .strip span{font-size:14px;color:var(--ink-soft);line-height:1.35;display:block}
+  @media(max-width:860px){.strip-in{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.strip-in{grid-template-columns:1fr}}
+
+  .ribbon{background:var(--red);color:#fff;overflow:hidden;padding:13px 0}
+  .ribbon-in{display:flex;gap:10px 44px;font-family:"Barlow Condensed";font-weight:700;font-size:21px;letter-spacing:.1em;text-transform:uppercase;justify-content:center;flex-wrap:wrap;text-align:center}
+  @media(max-width:700px){.ribbon-in{white-space:normal;text-align:center;gap:8px 26px}}
+
+  .filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:24px}
+  .filters button{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;font-size:15.5px;min-height:48px}
+  .filters button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:1080px){.grid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:820px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .p-card{background:#ffffff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(23,26,23,.06);min-width:0}
+  .p-tile{height:150px;display:grid;place-items:center;position:relative;background:#ffffff;border-bottom:1px solid #eee9da;overflow:hidden;padding:12px}
+  .p-tile svg{width:84px;height:84px;flex:none}
+  .p-tile.has-photo{height:210px;padding:0;background:#2b2118}
+  .p-tile.has-photo img.p-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%;display:block}
+  .p-tile .price-tag{position:absolute;top:10px;right:10px;background:var(--navy);color:#fff;font-family:"Barlow Condensed";font-weight:700;font-size:17px;padding:3px 10px;border-radius:6px;letter-spacing:.03em}
+  .p-body{padding:15px 16px 17px;display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+  .p-body h3{font-size:21.5px;line-height:1.15;margin:0;font-weight:600;overflow-wrap:break-word}
+  .p-body .note{font-size:15.5px;color:var(--ink-soft);margin:0;overflow-wrap:break-word}
+  .p-body .price{font-family:"Barlow Condensed";font-weight:700;font-size:23px;margin-top:auto;padding-top:6px}
+  .p-body a{margin-top:6px;text-align:center}
+  .p-body .add-btn{margin-top:6px;width:100%}
+  .t-navy,.t-red,.t-gold,.t-blue,.t-sand,.t-green{background:#ffffff}
+  .count-line{color:var(--ink-soft);font-size:15px;margin:0 0 14px}
+
+  .watch{background:#1a2015;color:#eef3f7}
+  .watch .tag{color:var(--hero-accent)}
+  .watch h2{color:#fff}
+  .watch-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media(max-width:860px){.watch-grid{grid-template-columns:1fr}}
+  .watch-card{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);border-radius:14px;padding:26px;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+  .watch-card .btn{margin-top:auto}
+  .watch-card h3{color:#fff;font-size:28px;margin:0 0 8px;text-transform:uppercase;overflow-wrap:break-word}
+  .watch-card p{color:#c3d2df;margin:0 0 14px}
+  .watch-card ul{margin:0 0 18px;padding-left:20px;color:#e6edf3}
+  .watch-card li{margin:6px 0}
+
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+  .about-grid p{font-size:17.5px;color:var(--ink-soft)}
+  .about-grid p strong{color:var(--ink)}
+  .about-lead{font-size:19.5px !important;line-height:1.6}
+  .about-story h3{font-size:23px;text-transform:uppercase;margin:28px 0 6px;color:var(--ink)}
+  .about-story h3:first-of-type{margin-top:24px}
+  .about-story p{margin:0 0 12px}
+  .milestones{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+  .milestones li{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);min-width:0}
+  .milestones .yr{font-family:"Barlow Condensed";font-weight:700;font-size:22px;color:var(--red);line-height:1.15}
+  .milestones b{display:block;font-size:16.5px;line-height:1.35}
+  .milestones span{font-size:15.5px;color:var(--ink-soft);line-height:1.45;display:block}
+  .about-stack{display:grid;gap:18px;min-width:0}
+  .fact-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0;box-shadow:0 2px 10px rgba(23,26,23,.05)}
+  .fact-box.tint{background:var(--surface)}
+  .fact-box h3{margin:0 0 12px;font-size:24px;text-transform:uppercase}
+  .fact-box ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .fact-box li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:15.5px}
+  .fact-box li:last-child{border-bottom:0;padding-bottom:0}
+  .fact-box li b{text-align:right}
+  .fact-box li a{overflow-wrap:anywhere;text-align:right;font-weight:700}
+  @media(max-width:420px){.milestones li{grid-template-columns:1fr;gap:2px}}
+
+  footer{background:var(--navy2);color:#c3d2df;padding:44px 0 36px}
+  footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+  @media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+  footer h3{color:#fff;font-size:21px;text-transform:uppercase;margin:0 0 10px}
+  footer a{color:#cdd8a4;overflow-wrap:anywhere}
+  footer p,footer li{font-size:15.5px}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+  footer li a{display:inline-flex;align-items:center;min-height:44px;padding:5px 0}
+  .foot-line{border-top:1px solid rgba(255,255,255,.18);margin-top:32px;padding-top:20px;text-align:center;font-size:15px;color:#9db0c0}
+
+  /* ---- Sticky shop bar (product categories stay visible while scrolling the store) ---- */
+  .shopbar{position:sticky;top:68px;z-index:40;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:20px}
+  .shopbar .sb-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:9px;flex-wrap:wrap}
+  .shopbar .sb-label{display:block;font-family:"Barlow Condensed";font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:15px;color:var(--ink-soft)}
+  .shopbar .filters{margin-bottom:0}
+  .cart-btn{background:var(--navy);color:#fff;border:2px solid var(--navy);border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;font-size:15.5px;min-height:48px}
+  .cart-btn:hover{background:var(--navy2)}
+
+  /* ---- On-page cart + checkout (payment portal connects at #paymentPortalSlot) ---- */
+  .cart-overlay{position:fixed;inset:0;background:rgba(9,12,9,.55);z-index:80;opacity:0;pointer-events:none;transition:opacity .2s}
+  .cart-overlay.open{opacity:1;pointer-events:auto}
+  .cart-drawer{position:fixed;top:0;right:0;height:100%;width:min(430px,100vw);background:var(--bg);z-index:90;transform:translateX(105%);visibility:hidden;pointer-events:none;transition:transform .25s ease,visibility 0s linear .25s;display:flex;flex-direction:column;box-shadow:-12px 0 32px rgba(0,0,0,.25)}
+  .cart-drawer.open{transform:translateX(0);visibility:visible;pointer-events:auto;transition:transform .25s ease}
+  .cart-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;background:var(--navy);color:#fff}
+  .cart-head h2{font-size:24px;margin:0;text-transform:uppercase;color:#fff}
+  .cart-close{background:transparent;border:2px solid rgba(255,255,255,.65);color:#fff;border-radius:8px;min-width:48px;min-height:48px;font-size:20px;cursor:pointer}
+  .cart-body{flex:1;overflow-y:auto;padding:18px 20px}
+  .cart-empty{color:var(--ink-soft);font-size:16.5px}
+  .cart-line{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .cart-line b{font-size:16.5px;line-height:1.3}
+  .cart-line .cl-price{font-family:"Barlow Condensed";font-weight:700;font-size:19px;text-align:right}
+  .qty-row{display:flex;align-items:center;gap:8px;margin-top:6px}
+  .qty-btn{width:44px;height:44px;min-height:44px;border:2px solid var(--line);background:var(--card);border-radius:8px;font-weight:700;font-size:18px;cursor:pointer;color:var(--ink)}
+  .qty-num{min-width:28px;text-align:center;font-weight:700}
+  .remove-btn{background:none;border:none;color:var(--red);font-weight:700;cursor:pointer;min-height:44px;padding:6px 4px;font-size:15px;text-decoration:underline}
+  .cart-sums{border-top:2px solid var(--line);margin-top:14px;padding-top:12px;display:grid;gap:7px;font-size:16.5px}
+  .cart-sums .row{display:flex;justify-content:space-between;gap:14px}
+  .cart-sums .total{font-family:"Barlow Condensed";font-weight:700;font-size:23px}
+  .cart-note{font-size:14.5px;color:var(--ink-soft);margin:10px 0 0;line-height:1.5}
+  .cart-actions{display:grid;gap:10px;margin-top:16px}
+  .portal-slot{border:2px solid var(--navy);border-radius:12px;padding:18px;background:var(--card);margin-top:14px}
+  .portal-slot h3{margin:0 0 6px;font-size:22px;text-transform:uppercase}
+  .portal-slot p{margin:0 0 12px;font-size:15.5px;color:var(--ink-soft)}
+  @media(prefers-reduced-motion:reduce){.cart-drawer,.cart-overlay{transition:none}}
+
+  /* ---- Hero play button (still image, tap to watch) ---- */
+  .play-row{display:inline-flex;align-items:center;gap:15px;margin-top:28px;text-decoration:none;color:#fff;min-height:64px}
+  .play-btn{width:64px;height:64px;flex:none;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+  .play-row:hover .play-btn{background:var(--red-dark)}
+  .play-row .play-txt{font-weight:600;font-size:17.5px;line-height:1.3;color:#e8eef4;text-align:left}
+  .play-row .play-txt b{display:block;color:#fff;font-family:"Barlow Condensed";font-size:21px;letter-spacing:.04em;text-transform:uppercase}
+
+  /* ---- Shipping facts on every product card ---- */
+  .ship-note{font-size:14px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:9px;margin:4px 0 0;line-height:1.5}
+
+  /* ---- Sold-out ribbon (rendered only on products marked sold out) ---- */
+  .p-tile .soldout-tag{position:absolute;top:16px;left:-36px;transform:rotate(-38deg);background:var(--red);color:#fff;font-family:"Barlow Condensed";font-weight:700;letter-spacing:.14em;font-size:14.5px;padding:5px 42px;text-transform:uppercase;z-index:2;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+  .p-card.soldout .p-tile svg{opacity:.5}
+
+  /* ---- Cards and figures used by the in-place additions ---- */
+  .sub-block{margin-top:48px}
+  .sub-block:first-of-type{margin-top:6px}
+  .sub-block>h3{font-size:clamp(24px,3vw,30px);text-transform:uppercase;margin:0 0 8px;line-height:1.1}
+  .sub-block>p{color:var(--ink-soft);margin:0 0 20px;max-width:720px;font-size:17.5px}
+  .pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .pair-grid+.pair-grid{margin-top:18px}
+  @media(max-width:700px){.pair-grid{grid-template-columns:1fr}}
+  .shot{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(23,26,23,.06);margin:0;display:flex;flex-direction:column;min-width:0}
+  .shot img{display:block;width:100%;height:auto}
+  .shot figcaption{padding:14px 16px 16px;font-size:15.5px;color:var(--ink-soft);line-height:1.5}
+  .shot figcaption b{display:block;color:var(--ink);font-family:"Barlow Condensed";font-weight:700;font-size:20px;letter-spacing:.02em;text-transform:uppercase;line-height:1.2;margin-bottom:3px}
+  .shot.wide{margin-bottom:24px}
+  .idea-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:980px){.idea-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:620px){.idea-grid{grid-template-columns:1fr}}
+  .idea{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 2px 10px rgba(23,26,23,.06);min-width:0}
+  .idea h3{font-size:22px;text-transform:uppercase;margin:0 0 7px;line-height:1.15;overflow-wrap:break-word}
+  .idea p{margin:0;font-size:16px;color:var(--ink-soft);line-height:1.55}
+  .idea .price-line{font-family:"Barlow Condensed";font-weight:700;font-size:21px;color:var(--ink);margin:0 0 7px}
+  .band-note{background:var(--olive-soft);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-top:18px}
+  .band-note p{margin:0;font-size:17px;line-height:1.55}
+  .band-note b{font-family:"Barlow Condensed";text-transform:uppercase;letter-spacing:.03em}
+
+  /* ---- Additions in place: New tags, paired-image tiles, phrase line, contest card ---- */
+  .new-tag{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-family:"Barlow Condensed";font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:6px;z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+  .p-tile.has-duo{height:210px;padding:0;display:flex;background:#2b2118}
+  .p-tile.has-duo img{width:50%;height:100%;object-fit:cover;display:block}
+  .p-tile.has-duo.contain{background:#ffffff}
+  .p-tile.has-duo.contain img{object-fit:contain}
+  .phrase-note{background:var(--surface);border-bottom:1px solid var(--line);padding:14px 0;text-align:center}
+  .phrase-note p{margin:0;font-size:16.5px;color:var(--ink-soft)}
+  .phrase-note b{font-family:"Barlow Condensed";text-transform:uppercase;letter-spacing:.03em;color:var(--ink)}
+  .watch-card.span{grid-column:1/-1}
+  @media(max-width:720px){.p-tile.has-duo{height:230px}}
+
+  /* ---- Phone layout (single page, reflows — no second version) ---- */
+  @media(max-width:720px){
+    /* On phones the header scrolls away and the shop bar is the sticky element */
+    nav{position:static}
+    .shopbar{top:0}
+    .wrap{padding:0 16px}
+    section{padding:44px 0}
+    .sec-head{margin-bottom:22px}
+    .sec-head p{font-size:17px}
+    /* Header collapses: brand on its own row, links in a 2x2 grid, Shop Now full width */
+    .nav-in{flex-direction:column;align-items:stretch;gap:10px;padding:12px 16px 14px}
+    .brand{margin-right:0;justify-content:center;text-align:left}
+    .brand b{font-size:21px}
+    .nav-links{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%}
+    .nav-links a{justify-content:center;background:rgba(255,255,255,.07);padding:10px 8px;font-size:15px}
+    .nav-in>.btn{width:100%}
+    /* Hero: darker vertical scrim so text never sits on bright photo areas */
+    .hero .scrim{background:linear-gradient(180deg,rgba(9,12,9,.86) 0%,rgba(9,12,9,.78) 55%,rgba(9,12,9,.62) 100%)}
+    .hero img.bg{object-position:center center}
+    .hero-in{padding:52px 0 20px;max-width:100%}
+    .hero h1{font-size:clamp(46px,14.5vw,64px)}
+    .hero .hello{font-size:15px;letter-spacing:.18em}
+    .hero .sub{font-size:18px;max-width:100%}
+    .hero-cta{flex-direction:column;gap:10px}
+    .hero-cta .btn{width:100%;min-height:50px}
+    .hero-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px;padding-top:20px}
+    /* Store filters become a tidy 2-column grid of full tap targets */
+    .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .filters button{width:100%;padding:10px 10px;font-size:15px}
+    .filters button:first-child{grid-column:1/-1}
+    .p-tile{height:168px}
+    .p-tile.has-photo{height:230px}
+    .p-tile svg{width:96px;height:96px}
+    .watch-card{padding:20px}
+    .watch-card .btn{width:100%;min-height:50px}
+    .fact-box{padding:20px}
+    footer{padding:36px 0 30px}
+  }
+  @media(max-width:420px){
+    .fact-box li{flex-direction:column;gap:2px}
+    .fact-box li b{text-align:left}
+    .ribbon-in{font-size:18px;gap:6px 18px}
+    .hero-facts{grid-template-columns:1fr}
+  }
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+  }
+</style>
+<style id="dec16-additions">
+.x-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:var(--shadow)}
+.x-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.x-badge{display:inline-block;font-family:"Barlow Condensed";font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:14px;padding:4px 10px;border-radius:999px;background:var(--olive-soft);color:var(--olive-dark);margin-bottom:8px}
+.x-badge.paid{background:#f6e3e3;color:var(--red-dark)}
+.x-card h3{margin:0 0 8px;font-size:24px;line-height:1.1;text-transform:uppercase}
+.x-card p{margin:0 0 8px;color:var(--ink-soft)}
+.x-card p.src{font-size:15px;color:#5f675f;overflow-wrap:anywhere}
+.x-price{font-family:"Barlow Condensed";font-weight:700;font-size:34px;color:var(--red);line-height:1}
+.x-plat{margin:0 0 34px}
+.x-plat>h3{font-size:28px;text-transform:uppercase;margin:0 0 6px}
+.x-plat>p{color:var(--ink-soft);margin:0 0 16px}
+.x-steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.x-steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px 16px 64px;position:relative}
+.x-steps li:before{content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--olive);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.x-dark{background:var(--navy);color:#fff}
+.x-dark .sec-head p{color:#d9dfd4}.x-dark .tag{color:var(--hero-accent)}
+.x-meta{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:16px}
+.x-meta td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top;overflow-wrap:anywhere}
+.x-meta td:first-child{font-weight:700;width:34%}
+</style>
+<style id="spacing-fix">
+/* Spacing and presentation only. Content, pictures, and design stay as made. */
+@media (max-width: 720px) {
+  .nav-in {
+    display: grid !important;
+    grid-template-columns: 1fr auto !important;
+    align-items: center !important;
+    gap: 8px 10px !important;
+    padding: 8px 14px 10px !important;
+  }
+  .nav-links {
+    grid-column: 1 / -1 !important;
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    width: 100% !important;
+  }
+  .nav-links a {
+    justify-content: center !important;
+    min-height: 42px !important;
+    padding: 8px 4px !important;
+    font-size: 14.5px !important;
+    text-align: center !important;
+  }
+  .nav-in > .btn {
+    width: auto !important;
+    min-height: 42px !important;
+    padding: 8px 14px !important;
+    white-space: nowrap !important;
+  }
+  .brand {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    justify-content: flex-start !important;
+    margin-right: 0 !important;
+    min-width: 0 !important;
+  }
+  .nav-in > .btn {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+  }
+  .nav-links { grid-row: 2 !important; }
+  .filters { justify-content: flex-start !important; }
+
+  .hero-facts {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
+    margin-top: 16px !important;
+    padding-top: 6px !important;
+  }
+  .hero-facts > div,
+  .hero-facts > div:last-child {
+    grid-column: auto !important;
+    display: block !important;
+    padding: 8px 0 9px !important;
+    border-bottom: 1px solid rgba(255,255,255,.18);
+    min-width: 0;
+  }
+  .hero-facts > div:last-child { border-bottom: 0; }
+  .hero-facts b {
+    font-size: 22px !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    display: block !important;
+  }
+  .hero-facts > div { font-size: 16px !important; }
+  .strip-in {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+    padding: 14px 0 !important;
+  }
+  .ribbon-in {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 6px 18px !important;
+    padding: 0 12px !important;
+    font-size: 17px !important;
+    letter-spacing: .06em !important;
+  }
+  .filters {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 8px !important;
+  }
+  .filters button:first-child { grid-column: auto !important; }
+  .filters button { width: calc(50% - 4px) !important; flex: 0 0 calc(50% - 4px) !important; }
+  .grid { grid-template-columns: 1fr !important; gap: 14px !important; }
+}
+@media (min-width: 721px) {
+  .hero-in { max-width: 1180px !important; }
+  .hero .sub { max-width: 620px !important; }
+  .hero-cta { max-width: 620px; }
+  .hero-facts {
+    display: grid !important;
+    width: 100% !important;
+    gap: 18px 28px !important;
+    align-items: start !important;
+  }
+  .hero-facts > div { min-width: 0; white-space: nowrap !important; }
+  .hero-facts b {
+    white-space: nowrap !important;
+    font-size: clamp(18px, 1.7vw, 24px) !important;
+    letter-spacing: .02em !important;
+  }
+  .ribbon-in {
+    flex-wrap: nowrap !important;
+    gap: 8px clamp(12px, 2vw, 36px) !important;
+    font-size: clamp(15px, 1.4vw, 21px) !important;
+    letter-spacing: .06em !important;
+  }
+  .strip-in { align-items: start !important; }
+}
+</style>
+
+<style id="spacing-fix-ideas">
+@media (min-width: 721px) {
+  .hero-facts { grid-template-columns: repeat(4, max-content) !important; justify-content: space-between !important; }
+}
+</style>
+
+
+<style id="spacing-fix-mid">
+@media (min-width: 721px) and (max-width: 980px) {
+  .nav-in { flex-wrap: nowrap !important; gap: 8px !important; padding-left: 16px !important; padding-right: 16px !important; }
+  .nav-links { flex-wrap: nowrap !important; margin-left: auto !important; }
+  .nav-links a { padding: 8px 7px !important; font-size: 15px !important; white-space: nowrap !important; }
+  .nav-in > .btn { flex: none !important; white-space: nowrap !important; }
+  .brand b { font-size: 20px !important; }
+}
+
+</style>
+<style id="spacing-fix-cards">
+/* Even card rows. Content and design stay as made. */
+@media (min-width: 721px) {
+  .x-grid {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    gap: 18px !important;
+  }
+  .x-grid > .x-card {
+    box-sizing: border-box !important;
+    flex: 1 1 calc((100% - 36px) / 3) !important;
+    max-width: calc((100% - 36px) / 3) !important;
+  }
+}
+@media (min-width: 1100px) {
+  .x-grid > .x-card {
+    flex: 1 1 calc((100% - 54px) / 4) !important;
+    max-width: calc((100% - 54px) / 4) !important;
+  }
+  #members-levels .x-grid > .x-card {
+    flex: 1 1 calc((100% - 36px) / 3) !important;
+    max-width: calc((100% - 36px) / 3) !important;
+  }
+  #optional-upgrades .x-grid > .x-card {
+    flex: 1 1 calc((100% - 36px) / 3) !important;
+    max-width: calc((100% - 36px) / 3) !important;
+  }
+}
+@media (min-width: 861px) {
+  .strip span { font-size: 13.5px !important; }
+  .strip-in { gap: 12px !important; }
+}
+</style>
+
+
+<style id="spacing-fix-small">
+@media (min-width: 721px) {
+  #install-free-site .x-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    justify-content: stretch !important;
+  }
+  #install-free-site .x-grid > div {
+    max-width: none !important;
+    flex: none !important;
+  }
+}
+@media (max-width: 380px) {
+  .brand b { font-size: 18px !important; white-space: nowrap !important; }
+  .brand small { white-space: nowrap !important; }
+  .nav-links a { font-size: 13.5px !important; padding: 8px 2px !important; white-space: nowrap !important; }
+  .nav-in > .btn { padding: 8px 10px !important; }
+}
+</style>
+
+
+<style id="spacing-fix-last">
+/* Leftover filter lines up with the column above it. Last membership row is centered. */
+@media (max-width: 720px) {
+  .filters { justify-content: flex-start !important; }
+}
+@media (min-width: 721px) {
+  #membership .idea-grid {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    gap: 18px !important;
+  }
+  #membership .idea-grid > .idea {
+    box-sizing: border-box !important;
+    flex: 0 1 calc((100% - 36px) / 3) !important;
+    max-width: calc((100% - 36px) / 3) !important;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<nav aria-label="Site">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Fridays With Frank — home">
+      <svg class="shield" viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1 37 6v13c0 11-7.4 19.4-17 24C10.4 38.4 3 30 3 19V6Z" fill="#c79a2e" stroke="#0b1a2b" stroke-width="1.5"/><path d="M20 5.5 33 9.3V19c0 8.8-5.6 15.7-13 19.7C12.6 34.7 7 27.8 7 19V9.3Z" fill="#10263d"/><path d="M11 27 17.5 15l4 7 2.5-3.5L29 27Z" fill="#d6454c"/><circle cx="20" cy="12" r="2.2" fill="#f3e3b3"/></svg>
+      <span><b>Fridays With Frank</b><small>Frank Sloup · Arizona</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#store">Store</a>
+      <a href="#watch">Watch</a>
+      <a href="#about">About Frank</a>
+      <a href="#membership">Membership</a>
+    </div>
+    <a class="btn btn-red btn-sm" href="#store">Shop Now</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="bg" src="images/img-1-80620b9ba364.webp" alt="A patrol SUV on a desert highway at sunset, red rock mountains and saguaro cactus across Arizona" />
+  <div class="scrim"></div>
+  <div class="wrap">
+    <div class="hero-in">
+      <p class="hello">Hello, Citizen.</p>
+      <h1>Fridays<br />With <span>Frank</span></h1>
+      <p class="sub">Welcome to the home of <strong>Frank Sloup</strong> — a deputy sheriff in Arizona for <strong>25 years</strong>, and the Frank from “Fridays With Frank.” Watch the best police videos on the internet with him in <strong>Bodycam Breakdowns</strong> — and play <strong>Bodycam Bingo</strong> while you watch.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="#store">Shop the Store</a>
+        <a class="btn btn-ghost" href="#watch">Watch the Show</a>
+      </div>
+      <a class="play-row" href="#watch" aria-label="Watch Fridays With Frank and Bodycam Breakdowns">
+        <span class="play-btn" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5Z" fill="#fff"/></svg></span>
+        <span class="play-txt"><b>Watch the show</b>Fridays With Frank &amp; Bodycam Breakdowns</span>
+      </a>
+      <div class="hero-facts">
+        <div><b>25 Years</b>Deputy sheriff, Arizona</div>
+        <div><b>220+ Episodes</b>Fridays With Frank</div>
+        <div><b>Daily</b>New videos every day</div>
+        <div><b>Bodycam Breakdowns &amp; Bingo</b>Play along while you watch</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <div class="item"><div class="ic" aria-hidden="true">✦</div><div><b>Packed by Frank himself</b><span>Frank packs the orders in Arizona and usually ships within about a week.</span></div></div>
+    <div class="item"><div class="ic" aria-hidden="true">➤</div><div><b>Free shipping at $50</b><span>Free shipping available when you spend $50.</span></div></div>
+    <div class="item"><div class="ic" aria-hidden="true">✓</div><div><b>All sales are final</b><span>Every order.</span></div></div>
+    <div class="item"><div class="ic" aria-hidden="true">★</div><div><b>Holiday deadline: Dec 10</b><span>Holiday orders must be placed by December 10 to make it before Christmas.</span></div></div>
+  </div>
+</div>
+
+<div class="ribbon" aria-label="Frank's phrases">
+  <div class="ribbon-in"><span>Hello, Citizen.</span><span>Mountain of Right</span><span>Valley of Wrong</span><span>Slow Learning Curve</span><span>Empatheticless</span><span>Accountability Attack</span></div>
+</div>
+
+<div class="phrase-note">
+  <div class="wrap">
+    <p><b>Every phrase, three ways:</b> each of the six phrases carried across a shirt, a hoodie, and a mug — so a favorite line can be worn two ways, or sit on the counter with the morning coffee.</p>
+  </div>
+</div>
+
+
+<section id="store">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">The Store</span>
+      <h2>Shop Fridays With Frank</h2>
+      <p>Coins, patches, hats, shirts, mugs, stickers, and Bodycam Bingo Cards.</p>
+    </div>
+    <div class="shopbar">
+      <div class="sb-row">
+        <span class="sb-label" id="shopbarLabel">Shop by category</span>
+        <button type="button" class="cart-btn" id="cartOpenBtn" aria-haspopup="dialog">Cart · <span id="cartCount">0</span> · <span id="cartTotal">$0.00</span></button>
+      </div>
+      <div class="filters" role="group" aria-labelledby="shopbarLabel">
+        <button type="button" data-filter="all" aria-pressed="true">All 35</button>
+        <button type="button" data-filter="coins" aria-pressed="false">Coins &amp; Patches</button>
+        <button type="button" data-filter="apparel" aria-pressed="false">Hats &amp; Shirts</button>
+        <button type="button" data-filter="home" aria-pressed="false">Mugs, Photo &amp; Bingo</button>
+        <button type="button" data-filter="small" aria-pressed="false">Stickers &amp; Small</button>
+      </div>
+    </div>
+    <p class="count-line" id="countLine">Showing all 35 products</p>
+    <div class="grid" id="productGrid"></div>
+  </div>
+</section>
+
+<section class="watch" id="watch">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Watch</span>
+      <h2>Fridays With Frank &amp; Bodycam Breakdowns</h2>
+    </div>
+    <div class="watch-grid">
+      <div class="watch-card">
+        <h3>Fridays With Frank</h3>
+        <p>Ride along with Deputy Frank Sloup in Arizona. New episodes from the road — traffic stops, teachable moments, and the Mountain of Right.</p>
+        <a class="btn btn-gold" href="https://www.youtube.com/channel/UCPMjr0tVC-rSRnpD3c8ihkA" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+      </div>
+      <div class="watch-card">
+        <h3>Bodycam Breakdowns</h3>
+        <p>Frank breaks down bodycam video from across the country — and you play along with Bodycam Bingo while you watch.</p>
+        <a class="btn btn-ghost" href="#store">Get Bodycam Bingo Cards</a>
+      </div>
+      <div class="watch-card span">
+        <h3>The Viewer Square Contest</h3>
+        <p>Viewers suggest the next bingo squares on Frank&rsquo;s Facebook page. The winning squares make the next edition &mdash; and the winners are named on it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">About Frank</span>
+      <h2>Meet Deputy Frank Sloup</h2>
+      <p>Twenty-five years on Arizona roads — and the deputy drivers now recognize before he ever reaches their window.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-story">
+        <p class="about-lead"><strong>Frank Sloup</strong> has been a deputy sheriff in Arizona for <strong>25 years</strong>, serving in the <strong>Pinal County Sheriff&rsquo;s Office traffic unit</strong>. Day in and day out, his work is the road: traffic stops, impaired drivers, and the split-second choices that decide whether a stop ends with a warning, a lesson, or a trip to jail.</p>
+        <h3>How Fridays With Frank started</h3>
+        <p>In <strong>2020</strong>, Frank teamed up with the Sheriff&rsquo;s Office social media team to film a short video about Arizona&rsquo;s new hands-free driving law. It was meant to explain a new law. Instead, it went viral — and <strong>Fridays With Frank was born</strong>.</p>
+        <p>The series has now passed <strong>220 episodes</strong>. What began as one short safety video became a Friday ride-along viewers plan their week around: real stops, real bodycam, and Frank&rsquo;s plainspoken way of walking drivers — and everyone watching — through what the law actually says and why it matters.</p>
+        <h3>Recognized on the road</h3>
+        <p>These days, the stops often start differently. Drivers Frank pulls over recognize him. Fans honk and wave when they pass him on the road. The uniform came first — the audience followed, because the man in the videos is the same deputy doing the job.</p>
+        <h3>His own channel, and beyond</h3>
+        <p>In <strong>December 2023</strong>, Frank launched his own YouTube channel. It has grown to <strong>over 600,000 subscribers</strong>. There, his <strong>Bodycam Breakdowns</strong> walk viewers through bodycam video step by step — with audiences playing <strong>Bodycam Bingo</strong> along with him as they watch.</p>
+        <p>Frank also hosts <strong>Bodycam Breakdown with Frank Sloup</strong> on <strong>Law&amp;Crime+</strong>, bringing the same close look at real footage to an even wider audience.</p>
+        <h3>This store is Frank, too</h3>
+        <p>There is no warehouse and no fulfillment team behind this store. <strong>Frank packs and ships every order himself, from Arizona</strong> — the same hands you see on camera are the ones that tape up your box.</p>
+        <ul class="milestones">
+          <li><span class="yr">2020</span><div><b>The video that started it</b><span>Frank films a short hands-free driving law video with the Sheriff&rsquo;s Office social media team. It goes viral, and Fridays With Frank is born.</span></div></li>
+          <li><span class="yr">220+</span><div><b>Episodes and counting</b><span>The Fridays With Frank series passes 220 episodes, and drivers he stops now recognize him.</span></div></li>
+          <li><span class="yr">Dec 2023</span><div><b>His own YouTube channel</b><span>Frank launches his own channel — now over 600,000 subscribers, home to Bodycam Breakdowns and Bodycam Bingo.</span></div></li>
+          <li><span class="yr">Today</span><div><b>On the road and on Law&amp;Crime+</b><span>Still serving in the Pinal County traffic unit, still hosting Bodycam Breakdown with Frank Sloup on Law&amp;Crime+, and still packing every store order himself.</span></div></li>
+        </ul>
+      </div>
+      <div class="about-stack">
+        <div class="fact-box">
+          <h3>Frank at a Glance</h3>
+          <ul>
+            <li><span>Service</span><b>25 years, deputy sheriff</b></li>
+            <li><span>Assignment</span><b>Pinal County Sheriff&rsquo;s Office — traffic unit</b></li>
+            <li><span>Series</span><b>Fridays With Frank — 220+ episodes</b></li>
+            <li><span>YouTube</span><b>600,000+ subscribers</b></li>
+            <li><span>Channel launched</span><b>December 2023</b></li>
+            <li><span>Also hosts</span><b>Bodycam Breakdown — Law&amp;Crime+</b></li>
+            <li><span>Membership</span><b>Mountain Of Right — $4.99/month</b></li>
+            <li><span>Contact</span><a href="mailto:Frank@FridaysWithFrank.com">Frank@FridaysWithFrank.com</a></li>
+          </ul>
+        </div>
+        <div class="fact-box tint">
+          <h3>Store Facts</h3>
+          <ul>
+            <li><span>Shipping</span><b>Free at $50</b></li>
+            <li><span>Packed &amp; shipped by</span><b>Frank, in Arizona</b></li>
+            <li><span>Ships</span><b>Within about a week</b></li>
+            <li><span>Sales</span><b>All sales final</b></li>
+            <li><span>Holiday orders</span><b>By December 10</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="membership" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:0">
+      <span class="tag">Membership</span>
+      <h2>Become a Member</h2>
+      <p>Join Mountain Of Right, Frank's YouTube channel membership — $4.99 a month, with early access and members-only videos and live streams.</p>
+      <div style="margin-top:20px">
+        <a class="btn btn-navy" href="https://www.youtube.com/channel/UCPMjr0tVC-rSRnpD3c8ihkA/join" target="_blank" rel="noopener">Join on YouTube ↗</a>
+      </div>
+    </div>
+    <figure class="shot wide" style="margin-top:30px">
+      <img src="images/img-2-e8d2012aa7f2.png" alt="The Fridays With Frank member emoji set — seven emojis in a row: a clipboard, a mountain peak, a valley, a gold sheriff badge, handcuffs, a bingo ball marked B 11, and a hat tip" loading="lazy" />
+      <figcaption><b>The member emoji set</b>A member emoji family — new ones named by member polls, and badges that grow like service stripes.</figcaption>
+    </figure>
+    <div class="pair-grid">
+      <figure class="shot">
+        <img src="images/img-3-723729c0e06f.png" alt="The December member postcard shown as a printed card on a wooden desk — a saguaro cactus wrapped in Christmas lights with a red bow, red mesas behind it, under a red Fridays With Frank banner" loading="lazy" />
+        <figcaption><b>December — the member card</b>Member cards land December 1 &mdash; members first, before any public sale.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/img-4-3099da02917c.png" alt="The Christmas in July postcard shown as a printed card on a wooden desk — a saguaro cactus wearing a Santa hat under a blazing summer sun, red mesas behind it, above a Fridays With Frank banner with holly berries" loading="lazy" />
+        <figcaption><b>Christmas in July — the member card</b>Member cards land July 1 &mdash; members first, before any public sale.</figcaption>
+      </figure>
+    </div>
+    <div class="idea-grid" style="margin-top:18px">
+      <div class="idea">
+        <h3>Members-Only Polls</h3>
+        <p>Members vote on what comes next — new emoji names, new bingo squares, new designs.</p>
+      </div>
+      <div class="idea">
+        <h3>Shout Outs &amp; the Member Roll</h3>
+        <p>Member names called out on the show, and a member roll that runs in the credits.</p>
+      </div>
+      <div class="idea">
+        <h3>Monthly Phone Wallpapers</h3>
+        <p>A fresh Fridays With Frank wallpaper every month, sized for a phone.</p>
+      </div>
+      <div class="idea">
+        <h3>Printable Bingo Cards</h3>
+        <p>Members print fresh bingo cards at home and play along live.</p>
+      </div>
+      <div class="idea">
+        <h3>Behind-the-Scenes Photo Posts</h3>
+        <p>Photo posts from the road and the set that never make the episodes.</p>
+      </div>
+      <div class="idea">
+        <h3>Extended Cuts</h3>
+        <p>Longer versions of the stops and the breakdowns, for members only.</p>
+      </div>
+      <div class="idea">
+        <h3>Member Discount &amp; First Windows</h3>
+        <p>A standing member discount, and members-first windows on every limited run before the public sale. Every limited run — postcards, patches, packs — reaches members before it reaches anyone else.</p>
+      </div>
+      <div class="idea">
+        <h3>One Premium Level</h3>
+        <p>An optional premium membership level carrying the physical perks — the postcards and the member mail. It sits beside Mountain Of Right, never instead of it: the $4.99 tier stays exactly as it is, untouched.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="for-franks-team">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>For Frank&rsquo;s Team</h2>
+      <p>The working setup that comes with this package — ready to run the list, the inbox, and the membership.</p>
+    </div>
+    <div class="idea-grid">
+      <div class="idea">
+        <h3>His Own Sub Account</h3>
+        <p>A GoHighLevel sub account set up for Frank as part of this package, free for him to use as is. It holds his own email and text list, one inbox for all his messages, a member community, and his automations. A short companion document travels with the package.</p>
+      </div>
+      <div class="idea">
+        <h3>An AI Agent for Chats &amp; Email</h3>
+        <p>Optional: an AI agent that helps answer his chats and email — a second pair of hands on the inbox, under his eye.</p>
+      </div>
+      <div class="idea">
+        <h3>A Voice Agent for the Merch Line</h3>
+        <p>Optional, and only with Frank&rsquo;s permission and his department&rsquo;s comfort: a voice agent in Frank&rsquo;s own voice, for the merch line only. It always names itself as his AI assistant.</p>
+      </div>
+      <div class="idea">
+        <h3>A Policies Page</h3>
+        <p>An idea for one clear policies page covering the store and the membership. Whether it runs is his department&rsquo;s call.</p>
+      </div>
+      <div class="idea">
+        <h3>One Inbox for Everything</h3>
+        <p>Email, texts, and channel messages land in one place, so nothing from a fan or a customer sits unanswered in a forgotten tab.</p>
+      </div>
+      <div class="idea">
+        <h3>Automations That Do the Chasing</h3>
+        <p>Order follow-ups, member welcomes, and restock notices send themselves — the routine mail runs on its own.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gift-from-shannon" style="background:var(--bg);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">A gift from a fan</span><h2>What I See for Fridays With Frank</h2><p>I am a true fan of Fridays With Frank, Bodycam Breakdowns and Bodycam Bingo. Everything below is a possibility I see for you, offered as a gift. Your site, your words and your store stay yours. Use any of it, or none.</p></div><div class="x-grid"><div class="x-card"><span class="x-badge">Gift 1</span><h3>Your free website</h3><p>The first website is your own site, upstyled, free to keep and install.</p></div><div class="x-card"><span class="x-badge">Gift 2</span><h3>A free HighLevel sub-account</h3><p>A workspace named for you, set up when you say yes. What it can do is explained below.</p></div><div class="x-card"><span class="x-badge">Your choice</span><h3>Optional upgrades</h3><p>Each one is defined below, so you can see what it does for you before you decide.</p></div></div></div></section>
+<section id="members-levels" style="background:var(--surface);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">Members levels</span><h2>From Free Fan to Inner Circle</h2><p>A separate members path that welcomes every viewer for free and gives fans who want more a clear next step. Mountain Of Right at $4.99 stays exactly as it is. Every price is an example and yours to set.</p></div><div class="x-grid"><div class="x-card"><span class="x-badge">Step 1, Free</span><div class="x-price">$0</div><h3>Free Bingo fan</h3><p>A free Bodycam Bingo card download in exchange for an email address, plus the store newsletter. A friendly first welcome that lets any viewer play along and join your list.</p><p class="src">Source: Your WooCommerce store can deliver the download, and the email list can be kept in the free HighLevel account offered below.</p></div><div class="x-card"><span class="x-badge paid">Step 2, Entry paid</span><div class="x-price">From $0.99</div><h3>YouTube member</h3><p>Your existing YouTube channel membership, with member chats and badges, stays the heart of membership. The member ideas above, such as voting, shout-outs and downloads, fit right in here.</p><p class="src">Source: YouTube lets US creators pick membership levels from $0.99 up (YouTube Help).</p></div><div class="x-card"><span class="x-badge paid">Step 3, Mid tier</span><div class="x-price">$5 a month</div><h3>Bingo Club</h3><p>Monthly printable Bingo packs, members-first patch and postcard drops, and a member store discount.</p><p class="src">In line with Donut Operator’s Patreon Tier 2 at $5.</p></div><div class="x-card"><span class="x-badge paid">Step 4, Top tier</span><div class="x-price">$25 a month</div><h3>Frank’s Inner Circle</h3><p>The physical postcard and numbered patch program, signed items and early access. This is the physical-perk level above, given a name and a suggested price.</p><p class="src">In line with Donut Operator’s Tier 3 at $25.</p></div><div class="x-card"><span class="x-badge paid">In the store, for everyone</span><div class="x-price">$10</div><h3>Printable packs</h3><p>Printable Bodycam Bingo party packs and seasonal postcard sets sold in the store, so fans who do not join can still buy a piece of the show.</p><p class="src">Source: $10, matching your current Bodycam Bingo Cards at $10.</p></div></div><p style="margin-top:16px;color:var(--ink-soft);font-size:16px">Donut Operator Patreon tiers are $1, $5 and $25 (patreon.com/cw/donutoperator/membership). Things Police See offers Patreon tiers at $5, $10, $25 and $100. Suggested prices are examples only; every price is yours to set.</p></div></section>
+<section id="platform-possibilities" style="background:var(--bg);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">Your platforms</span><h2>Every Platform You Are On</h2><p>You are on 8 platforms of your own, by name below, found from the links on your website and YouTube channel and checked December 16, 2026. Each already includes tools, many of them free, that could carry the ideas on this site.</p></div><div class="x-plat"><h3>1. Frank Sloup on YouTube (@FrankSloup), your main channel</h3><p>About 620,000 subscribers and about 1,200 videos (channel page, checked December 16, 2026), with your Mountain Of Right membership at $4.99 a month. Your public channel page, checked December 16, 2026, shows your membership Join button, a Members-only videos shelf, members-only Live Chats with Frank, Posts, Shorts, Live, Podcasts and Playlists tabs, and five profile links: Facebook, Top Videos Channel, Instagram, TikTok and Website.</p><div class="x-grid"><div class="x-card"><span class="x-badge">Free feature</span><h3>Posts with polls, quizzes and images</h3><p>What it is: YouTube posts let you share polls, quizzes, images, GIFs, text and video on your Posts tab and Home tab, and subscribers may get a notification.</p><p>What it could do for you: A weekly Bingo poll, a “guess the phrase” quiz, or a behind-the-scenes photo keeps fans playing along between episodes.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Members-only posts</h3><p>What it is: Posts can be set to members-only, or to members at certain levels.</p><p>What it could do for you: A members-only post can share a new Bingo card or a postcard preview with members first.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Profile links</h3><p>What it is: YouTube allows up to 14 profile links, and the first one is shown most prominently.</p><p>What it could do for you: Your store, the free Bingo download and your member sign-up could each have their own link, with the one you most want fans to see placed first.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Home tab layout</h3><p>What it is: The Home tab can feature a video, a playlist, your Posts shelf or a featured channel such as Frank Sloup Top Videos.</p><p>What it could do for you: New visitors see your best episodes, your second channel and your latest posts right away.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>End screens</h3><p>What it is: End screens can point viewers to the next video, a playlist, the channel or Subscribe.</p><p>What it could do for you: Every episode can send viewers straight on to the next Bodycam Breakdown or to Frank Sloup Top Videos.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Premieres</h3><p>What it is: A Premiere lets you and your viewers watch a new video together in real time, with a public watch page where fans can set reminders, chat and comment beforehand.</p><p>What it could do for you: A Friday premiere can become a shared watch party where fans play Bodycam Bingo together.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Podcasts playlist</h3><p>What it is: The Podcasts tab holds playlists marked as podcasts.</p><p>What it could do for you: Longer conversations, such as your agency visits, could be gathered as a podcast playlist for fans who like to listen.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Membership levels</h3><p>What it is: YouTube channel memberships can have up to 6 price levels, and each level can offer 1 to 5 perks. Higher levels include all the perks of the lower levels. Perks can include custom badges, custom emoji, members-only posts, videos, Shorts, live streams and live chat, members-first videos, member milestone chats and a member recognition shelf.</p><p>What it could do for you: Your YouTube membership could hold the Bingo Club and Inner Circle ideas as levels, each with its own perks.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Custom loyalty badges and emoji</h3><p>What it is: Members can show badges that mark how long they have been members, and you can upload your own custom badges. Custom emoji let members use exclusive emoji in comments and live chat.</p><p>What it could do for you: Badges that grow like service stripes, and Frank emoji from the accepted concept sheet, would let loyal members show their pride.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Gift memberships</h3><p>What it is: Gift memberships let you or a viewer buy another viewer one month of membership, during a live stream or Premiere.</p><p>What it could do for you: During a members live chat or a premiere, fans could gift memberships to each other, welcoming new members into the community.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Membership trials</h3><p>What it is: YouTube can offer eligible viewers a free one-month membership trial.</p><p>What it could do for you: Curious viewers can try member perks for a month and see what they enjoy.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Super Thanks</h3><p>What it is: Fans pay to view a fun animation and have their message highlighted in a video or Short’s comments.</p><p>What it could do for you: Fans who want to say thank you for a breakdown get a highlighted message.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Super Chat and Super Stickers</h3><p>What it is: During live streams, fans pay to have their messages or animated images highlighted in live chat.</p><p>What it could do for you: In your live chats, a fan’s question or shout-out can stand out.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>YouTube Shopping</h3><p>What it is: Eligible Partner Program creators can show products from their own store, or tag products, with a Shopping button on videos or a product sticker on Shorts.</p><p>What it could do for you: Bodycam Bingo cards, coins and hats could appear right beside the episodes where fans see them.</p></div></div></div><div class="x-plat"><h3>2. Frank Sloup Top Videos, your second YouTube channel</h3><p>Your main channel links to Frank Sloup Top Videos and features it in a Home tab shelf. The same free and paid YouTube tools are available to this channel too, and here are possibilities just for it.</p><div class="x-grid"><div class="x-card"><span class="x-badge">Free feature</span><h3>Its own profile links and Home tab</h3><p>What it is: Each YouTube channel has its own profile links, up to 14, and its own Home tab layout.</p><p>What it could do for you: Top Videos could link straight to your store, your free Bingo download and your main Fridays With Frank channel, so viewers of your most-watched clips find the rest of your world.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>End screens and playlists</h3><p>What it is: End screens and playlists can guide viewers from one clip to the next.</p><p>What it could do for you: A viewer who enjoys one top clip can be led to the next, then to a full Bodycam Breakdown on your main channel.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Posts with polls</h3><p>What it is: Posts with polls, quizzes and images can appear on the channel’s Posts tab.</p><p>What it could do for you: Quick Bingo or phrase polls can reach the fans who follow your top clips.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Memberships on the second channel</h3><p>What it is: YouTube channel memberships can be turned on per channel, if the channel meets YouTube’s eligibility.</p><p>What it could do for you: If you ever choose, Top Videos could offer its own member perks, or point members to the membership on your main channel.</p></div></div></div><div class="x-plat"><h3>3. fridayswithfrank.com, your website and WooCommerce store</h3><p>Your store’s own code shows WordPress with WooCommerce, WooPayments, the WooCommerce Google Analytics integration and CoBlocks. WooCommerce includes many tools at no extra cost, and WooCommerce also sells optional paid extensions.</p><div class="x-grid"><div class="x-card"><span class="x-badge">Free feature</span><h3>A Play Along home for Bingo</h3><p>What it is: WooCommerce categories group products for browsing.</p><p>What it could do for you: Bodycam Bingo could have its own Play Along category, linked from the store, so fans find the game quickly. No new plugin needed.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Products that go together</h3><p>What it is: WooCommerce Linked Products supports upsells and cross-sells.</p><p>What it could do for you: A Bingo and mug pairing, or a coin and patch pairing, can be suggested right on the product page.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Grouped products</h3><p>What it is: Grouped products, included in WooCommerce, let customers add several similar products to the cart from one page.</p><p>What it could do for you: All your challenge coins, or all your shirts, could be offered together on one page.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Downloadable products</h3><p>What it is: WooCommerce can sell virtual and downloadable products, with download limits and expiry dates.</p><p>What it could do for you: Printable Bingo party packs and seasonal postcard sets could be delivered automatically after purchase.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Coupons</h3><p>What it is: WooCommerce has built-in coupons: percentage, fixed cart and fixed product discounts, with usage restrictions and limits, under Marketing, then Coupons.</p><p>What it could do for you: A member store discount or a seasonal offer can be set up with its own code and end date.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Product reviews</h3><p>What it is: Customers can leave product reviews and star ratings, and you can show a “verified owner” label.</p><p>What it could do for you: Happy customers’ words can help the next fan decide on a coin, hat or Bingo pack.</p></div><div class="x-card"><span class="x-badge paid">Paid extension</span><h3>Product Bundles</h3><p>What it is: A paid WooCommerce extension that sells a fixed kit as one product at one price.</p><p>What it could do for you: The Frank Gift Set idea, with Bingo, a phrase card, a sticker and a coin, could be sold as one bundle.</p></div><div class="x-card"><span class="x-badge paid">Paid extension</span><h3>Product Add-Ons</h3><p>What it is: A paid WooCommerce extension that collects custom fields on a product, such as a name to sign.</p><p>What it could do for you: Fans could add the name they would like on a signed photo when they order.</p></div></div></div><div class="x-plat"><h3>4. Facebook, Frank Sloup (frank.sloup.official)</h3><p>Your website and your YouTube channel both link to your Facebook.</p><div class="x-grid"><div class="x-card"><span class="x-badge">Free feature</span><h3>Meta Business Suite</h3><p>What it is: Meta describes Business Suite as a free tool for publishing, a shared inbox and insights across Facebook and Instagram.</p><p>What it could do for you: Posts and fan messages from both platforms can be handled in one place.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Facebook Stars</h3><p>What it is: Fans send Stars on live broadcasts, Reels, videos, photos and text posts, and Meta pays creators 1 cent for every Star. Eligible creators need 500 followers for at least 30 days.</p><p>What it could do for you: Fans can show their appreciation on your Facebook posts and lives.</p></div></div></div><div class="x-plat"><h3>5. Instagram, @frank.sloup.official</h3><p>Your website and your YouTube channel both link to your Instagram.</p><div class="x-grid"><div class="x-card"><span class="x-badge">Free feature</span><h3>Instagram broadcast channels</h3><p>What it is: A broadcast channel lets a public account with more than 1,000 followers share announcements, behind-the-scenes content and polls. Fans can react, reply and vote, and channels are public. Instagram says channels are still being released and are not available to everyone.</p><p>What it could do for you: A broadcast channel could share Friday episode news and Bingo polls with fans who join.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>Instagram Subscriptions</h3><p>What it is: Eligible professional accounts with at least 10,000 followers can offer paid subscriptions for video and audio content.</p><p>What it could do for you: Subscriber-only clips or behind-the-scenes moments could be a possibility on Instagram.</p></div></div></div><div class="x-plat"><h3>6. Threads, @frank.sloup.official</h3><p>Your Threads profile, "The Frank from Fridays With Frank," shows about 4,700 followers and 2 threads (threads.com, checked December 16, 2026). It comes with your Instagram account, so it is already yours.</p><div class="x-grid"><div class="x-card"><span class="x-badge">Free feature</span><h3>Text posts, polls and replies</h3><p>What it is: Threads is Meta's free text and conversation app, linked to your Instagram account, where followers can reply and repost.</p><p>What it could do for you: The 4,700 people already following you there could get a short Friday line, a Frankism of the week or a Bingo square poll, written once and shared.</p></div><div class="x-card"><span class="x-badge">Free feature</span><h3>Cross-sharing from Instagram</h3><p>What it is: Posts can be shared between Instagram and Threads from the same account.</p><p>What it could do for you: Clips you already post on Instagram can reach your Threads followers too, with no new filming.</p></div></div></div><div class="x-plat"><h3>7. TikTok, @frank.sloup.official</h3><p>Your website and your YouTube channel both link to your TikTok.</p><div class="x-grid"><div class="x-card"><span class="x-badge">Free feature</span><h3>TikTok Studio</h3><p>What it is: TikTok Studio offers free tools for creating, posting, managing comments and analytics.</p><p>What it could do for you: Comments and performance on your TikTok clips can be managed in one place.</p></div><div class="x-card"><span class="x-badge paid">Paid feature, fans pay</span><h3>TikTok Series</h3><p>What it is: Series lets eligible creators share premium content as collections that fans pay for. TikTok lists eligibility as 18 or older, at least 10,000 followers, and recent posting and views.</p><p>What it could do for you: A collection of extended breakdowns could be offered as premium content on TikTok.</p></div></div></div><div class="x-plat"><h3>8. LinkedIn, frank-sloup</h3><p>Your website links to your LinkedIn profile.</p><div class="x-grid"><div class="x-card"><span class="x-badge">Free feature</span><h3>LinkedIn newsletters</h3><p>What it is: LinkedIn lets members create a newsletter, invite connections and followers to subscribe, and notifies subscribers of each new edition.</p><p>What it could do for you: A LinkedIn newsletter could share your story, your public speaking and your agency visits with a professional audience.</p></div></div></div><p style="color:var(--ink-soft);font-size:16px">Sources: YouTube Help (memberships levels and perks, gift memberships, posts, premieres, how to earn money on YouTube, YouTube Shopping), WooCommerce documentation (coupons, downloadable products, reviews, grouped products, bundles and add-ons), Meta Business Suite, Instagram Help Center (broadcast channels, subscriptions), Facebook for Creators (Stars), TikTok (Studio, Series) and LinkedIn Help (newsletters). Eligibility for paid features is set by each platform.</p></div></section>
+<section id="franks-wider-world" style="background:var(--surface);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">Your whole web</span><h2>The Fridays With Frank Family</h2><p>The show reaches far beyond your own channels. These are the people and places connected to it, from public sources, with ideas that respect the office and your role.</p></div><div class="x-grid"><div class="x-card"><span class="x-badge">Connected</span><h3>Pinal County Sheriff's Office</h3><p>Where Fridays With Frank is published. The office's Facebook "Fridays With Frank" video page shows about 2.7 million followers, and the series also runs on the office's YouTube channel.</p><p class="src">Source: facebook.com/watch/PinalCountySO; SMILE Conference speaker page for Sam Salzwedel ("PCSO has more than 2.5 million social media followers and is home to the viral series Fridays With Frank").</p></div><div class="x-card"><span class="x-badge">Connected</span><h3>Sam Salzwedel, the creator behind the camera</h3><p>Public Information Officer for the Pinal County Sheriff's Office. Sam came up with the idea for Fridays With Frank in 2021, and the series helped the office earn a YouTube Gold Creator Award. He won a Rocky Mountain Emmy in 2023 and has five other nominations.</p><p class="src">Source: smileconference.com/speaker/sam-salzwedel; pinal.gov/1362/Media-Inquiries; your own Facebook video "Meet the creator of Fridays With Frank."</p></div><div class="x-card"><span class="x-badge">Connected</span><h3>Sheriff Mark Lamb (retired)</h3><p>Your sheriff when the series began, and the face of the office's earlier safety videos with you. Now retired, he wrote Ten 7, released July 2025, about starting a business after you hang up the uniform.</p><p class="src">Source: jlwilkinsonconsulting.com/lamb_mark_sheriff; youtube.fandom.com/wiki/Frank_Sloup.</p></div><div class="x-card"><span class="x-badge">Connected</span><h3>Sheriff Ross Teeple</h3><p>Sworn in on December 18, 2024, and Pinal County Sheriff since January 1, 2025.</p><p class="src">Source: KVOA and AZ Free News, December 2024.</p></div></div><h3 style="margin:30px 0 14px;font-size:26px;text-transform:uppercase">Possibilities with the people behind the show</h3><div class="x-grid"><div class="x-card"><span class="x-badge">Idea</span><h3>A thank-you shelf for the people behind the show</h3><p>A small "Fridays With Frank family" panel on your site that credits Sam, the office and the sheriffs, and links to the office's official episodes, so fans see where it all started.</p></div><div class="x-card"><span class="x-badge">Idea</span><h3>A behind-the-camera members extra</h3><p>With Sam's and the office's comfort, a members-only post or short live chat about how an episode comes together.</p></div><div class="x-card"><span class="x-badge">Idea</span><h3>Ten 7 and the life after the uniform</h3><p>Sheriff Lamb's book is about building something of your own after the badge, which is what your store already is. A friendly mention or a shared live could suit both audiences, if he likes the idea.</p></div></div></div></section>
+<section id="free-highlevel" style="background:var(--bg);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">Free for you</span><h2>Your Free HighLevel Sub-Account</h2><p>What a HighLevel sub-account named for you can do for Fridays With Frank, item by item.</p></div><p style="max-width:760px">HighLevel is an all-in-one business system: customer contacts, email, forms, calendars, member areas and simple websites, all in one place. I am offering you your own free HighLevel sub-account as a gift, so the fans, members and customers who love Fridays With Frank can be looked after in one friendly place.</p><p style="max-width:760px">How it starts: Your free HighLevel sub-account is set up, and your access begins, when you say yes and give me the email address to send your invite to. There is no extra cost to you.</p><p style="max-width:760px">Your WooCommerce store stays exactly as it is. HighLevel works alongside it, keeping track of the people and conversations around your store.</p><div class="x-grid" style="margin-top:18px"><div class="x-card"><span class="x-badge">Free</span><h3>One place for customer and store questions</h3><p>What it is: One inbox that brings together emails, website chat and messages from your social pages, with a contact record for each person.</p><p>What it does for you: When a fan asks about an order, a size or a signed photo, you or your team see the question and the person’s earlier messages together, so every fan gets a quick, friendly answer.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>An email list from the free Bingo download</h3><p>What it is: A simple sign-up form that gives a viewer a free Bodycam Bingo card in exchange for an email address, and adds them to your list.</p><p>What it does for you: Every Friday, new viewers who play along can become people you can reach directly with news of new episodes, new merch and member drops.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>Member extras, organized</h3><p>What it is: A members area with a download library and, if you like, a private community.</p><p>What it does for you: Wallpapers, printable Bingo packs, behind-the-scenes photos and extended cuts each have a tidy home, and only your members can open them. Bingo Club and Inner Circle perks are easy to hand out.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>Forms for viewer ideas and polls</h3><p>What it is: Easy forms and surveys for your website.</p><p>What it does for you: Viewers can send Bingo square ideas, and members can vote on the next breakdown, design or emoji name, with every answer collected in one list for you to choose from.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>Follow-up emails, written once</h3><p>What it is: Ready-made welcome, thank-you, member-first and newsletter emails that can go out on their own.</p><p>What it does for you: A new fan, member or customer gets a warm welcome right away, and members hear first about the July and December postcard drops, without you writing each message by hand.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>A calendar, if useful</h3><p>What it is: An online booking calendar.</p><p>What it does for you: If you ever take speaking requests, meet-and-greets or team calls, people can pick an open time themselves and get a reminder.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>Websites and funnels, if useful</h3><p>What it is: A page builder for simple landing pages, such as a Bingo download page or a members sign-up page.</p><p>What it does for you: You can add a focused page for one offer without changing your main website or store.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>Reviews and feedback in one spot</h3><p>What it is: A place to gather customer feedback and reviews.</p><p>What it does for you: Happy customers’ kind words are easy to collect and share, and any concern gets answered personally.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>Social posts planned ahead</h3><p>What it is: A planner for scheduling posts across your social accounts.</p><p>What it does for you: Episode announcements, Bingo nights and merch drops can be lined up in advance, so posting takes less of your week.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>QR codes for your merch</h3><p>What it is: QR codes that open a page you choose.</p><p>What it does for you: A QR code on a postcard, patch card or Bingo pack can take fans straight to the store, the free Bingo download or the members page.</p></div><div class="x-card"><span class="x-badge">Free</span><h3>See it all on your phone</h3><p>What it is: The HighLevel mobile app.</p><p>What it does for you: You can check messages, new sign-ups and member requests from your phone, wherever the day takes you.</p></div></div><p style="margin-top:16px">Optional paid extras, such as email or text sending and AI chat help, are only ever added if you choose them, and I will tell you any cost before anything is turned on.</p></div></section>
+<section id="optional-upgrades" style="background:var(--surface);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">Optional upgrades</span><h2>Upgrades, Defined</h2><p>The free website, the With Ideas website and the free sub-account are gifts. These upgrades are optional, each defined so you can see its value. Choose any, all or none.</p></div><div class="x-grid"><div class="x-card"><span class="x-badge paid">Optional</span><h3>HighLevel setup for you</h3><p>What it is: After your free sub-account is set up, I prepare the contact forms, the Bingo download sign-up, the welcome and follow-up emails, the member downloads area and the viewer idea forms.</p><p>What it does for you: Your free sub-account is ready to use from day one, set up around Fridays With Frank, instead of you starting from a blank screen.</p></div><div class="x-card"><span class="x-badge paid">Optional</span><h3>Members path setup</h3><p>What it is: I help set up the free-to-paid members steps: the free Bingo download, member downloads and polls, Bingo Club and Inner Circle perks, and the members-first release windows.</p><p>What it does for you: Fans have a clear, welcoming path from free viewer to member, and your members get their extras on time.</p></div><div class="x-card"><span class="x-badge paid">Optional</span><h3>Store features switched on</h3><p>What it is: I set up the WooCommerce features your store already includes, such as a Play Along category for Bingo, product pairings and member coupons.</p><p>What it does for you: Fans find Bingo faster, see items that go well together, and members can use their store discount easily.</p></div><div class="x-card"><span class="x-badge paid">Optional</span><h3>New merchandise and artwork</h3><p>What it is: I help turn the merchandise ideas, seasonal postcards and Bingo packs into finished designs, and gather supplier quotes.</p><p>What it does for you: New products reach your store ready to sell, with every design and price your choice.</p></div><div class="x-card"><span class="x-badge paid">Optional</span><h3>Email and text messages to fans</h3><p>What it is: Sending newsletters, drop announcements and member updates by email, or by text if you choose.</p><p>What it does for you: Your fans hear about new episodes and releases directly. Sending has a small usage cost, which I would show you before anything is sent.</p></div><div class="x-card"><span class="x-badge paid">Optional</span><h3>AI chat help for store questions</h3><p>What it is: An optional assistant that answers common store questions, such as shipping times, with a person taking over when needed.</p><p>What it does for you: Fans get answers at any hour, and routine questions take less of your time. It is a paid HighLevel service, used only if you want it.</p></div></div></div></section>
+<section id="putting-it-to-work" style="background:var(--bg);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">A simple plan</span><h2>Putting It to Work, One Step at a Time</h2><p>If you like the ideas, here is one gentle order to try them, free pieces first.</p></div><ol class="x-steps"><li><b>Week 1.</b> Turn on the free pieces: profile links in the right order on both YouTube channels, a Friday poll on Posts, and the free Bingo download that starts your own email list in HighLevel.</li><li><b>Weeks 2 to 4.</b> Add the Play Along category, product pairings and a member coupon in your WooCommerce store, all features it already includes, and a welcome email that greets every new Bingo fan.</li><li><b>Month 2.</b> Open the members levels you like, beside Mountain Of Right, with polls, printable Bingo packs and members-first windows.</li><li><b>Month 3.</b> Seasonal drops (the December and Christmas in July member cards), a Friday premiere watch party, and a look at what your fans liked most, all in one place on your phone.</li></ol></div></section>
+<section id="install-free-site" style="background:var(--surface);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">If the free site is all you want</span><h2>Install Your Free Website, Your Way</h2><p>The steps use your own metadata and your own site setup, so nothing about how search engines and fans find you changes.</p></div><div class="x-grid"><div><table class="x-meta"><tr><td>Page title</td><td>Frank Sloup</td></tr><tr><td>Description</td><td>Buy Fridays With Frank merchandise here! | T-shirts, hats, stickers, challenge coins and more! | Owned and operated by Frank Sloup</td></tr><tr><td>Social share image</td><td>FWF-Horizontal-Black.png (your og:image)</td></tr><tr><td>Site icon</td><td>Frank Patch icon (cropped-Frank-Patch)</td></tr><tr><td>Tracking</td><td>Google Tag Manager GTM-WV2W2BFX</td></tr><tr><td>Address</td><td>https://fridayswithfrank.com/ (canonical)</td></tr><tr><td>Built with</td><td>WordPress 7.1.5, WooCommerce 11.3.2, Elementor, Yoast SEO</td></tr></table><p style="margin-top:12px;color:var(--ink-soft);font-size:16px">Read from your own home page code, December 16, 2026.</p></div><div><ol class="x-steps"><li>Back up first. Take a full backup of your site with your host’s backup tool or a backup plugin. Open your home page in Elementor and use Save as Template, so today’s design can come back with one click.</li><li>Copy the free website. Open the free website file (Website 1, index.html) in a text editor and copy everything in it. The pictures are inside the file, so there is nothing extra to upload.</li><li>Add a new page. In WordPress, go to Pages, then Add New, and title it Fridays With Frank (new).</li><li>Use Elementor Canvas. Choose Edit with Elementor, and in the page settings set Page Layout to Elementor Canvas, so the theme header and footer step aside. The file brings its own menu and footer.</li><li>Paste it in. Add one HTML widget and paste the file into it.</li><li>Check it privately. Publish the page privately first and look at it on a phone and a computer. Your WooCommerce store, cart and checkout stay exactly where they are.</li><li>Keep your own metadata. Your title, description, social image, icon and Google Tag Manager come from your WordPress, Yoast SEO and theme settings, not from the page body, so they stay. If the new page becomes your home page, copy the same Yoast title and description into its Yoast box.</li><li>Choose how visitors reach it. Keep your current home page and add the new page to your menu, or make the new page your home page under Settings, then Reading, and keep the old home page as a draft.</li></ol></div></div><p style="margin-top:16px">If you would rather not do this yourself, I am happy to install it for you at no cost.</p></div></section>
+<section id="say-the-word" class="x-dark" style="background:var(--navy);border-top:1px solid var(--line)"><div class="wrap"><div class="sec-head"><span class="tag">Interested?</span><h2>Just Say the Word</h2><p>If anything here interests you, reply and tell me what you like. I would love to help with what I see for you.</p></div><a class="btn btn-red" href="mailto:shannon.laine.watson@gmail.com?subject=Fridays%20With%20Frank%20gift">Reply to Shannon</a> <p style="margin-top:14px">Shannon Watson, Founder, Ready + Rated and Ensign Universal Solutions LLC</p></div></section>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Fridays With Frank</h3>
+        <p>Frank Sloup — 25 years a deputy sheriff in Arizona. Fridays With Frank, Bodycam Breakdowns, and Bodycam Bingo. He packs and ships every order himself from Arizona.</p>
+      </div>
+      <div>
+        <h3>Store Facts</h3>
+        <ul>
+          <li>Free shipping when you spend $50</li>
+          <li>All sales are final</li>
+          <li>Ships within about a week</li>
+          <li>Holiday orders by December 10 for Christmas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/channel/UCPMjr0tVC-rSRnpD3c8ihkA" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/frank.sloup.official/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100095062686329" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@frank.sloup.official" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="mailto:Frank@FridaysWithFrank.com">Frank@FridaysWithFrank.com</a></li>
+          <li><a href="#store">Store</a></li>
+          <li><a href="#watch">Watch</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-line">Fridays With Frank · Frank Sloup · Arizona</p>
+  </div>
+</footer>
+
+<!-- Cart drawer + checkout. The checkout step ends at the payment portal slot:
+     his team connects his existing payment portal at #paymentPortalSlot. -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="cart-head">
+    <h2 id="cartTitle">Your Cart</h2>
+    <button type="button" class="cart-close" id="cartCloseBtn" aria-label="Close cart">✕</button>
+  </div>
+  <div class="cart-body">
+    <div id="cartView">
+      <div id="cartLines"></div>
+      <div class="cart-sums" id="cartSums" hidden>
+        <div class="row"><span>Subtotal</span><b id="sumSubtotal">$0.00</b></div>
+        <div class="row"><span>Shipping</span><b id="sumShipping">—</b></div>
+        <div class="row total"><span>Total</span><span id="sumTotal">$0.00</span></div>
+      </div>
+      <p class="cart-note" id="shipNote">Free shipping at $50. All sales final.</p>
+      <div class="cart-actions">
+        <button type="button" class="btn btn-red" id="toCheckoutBtn">Checkout</button>
+        <button type="button" class="btn btn-outline" id="keepShoppingBtn">Keep Shopping</button>
+      </div>
+    </div>
+    <div id="checkoutView" hidden>
+      <div id="checkoutLines"></div>
+      <div class="cart-sums">
+        <div class="row"><span>Subtotal</span><b id="coSubtotal">$0.00</b></div>
+        <div class="row"><span>Shipping</span><b id="coShipping">—</b></div>
+        <div class="row total"><span>Total</span><span id="coTotal">$0.00</span></div>
+      </div>
+      <p class="cart-note">All sales are final. Packed by Frank himself in Arizona — ships within about a week. Free shipping at $50.</p>
+      <!-- PAYMENT PORTAL CONNECTION POINT: his team wires his existing payment portal into this slot. -->
+      <div class="portal-slot" id="paymentPortalSlot">
+        <h3>Payment</h3>
+        <p>Secure payment runs through the store payment portal, connected here at checkout.</p>
+        <button type="button" class="btn btn-navy" id="payBtn" style="width:100%">Pay <span id="payTotal">$0.00</span></button>
+        <p class="cart-note" id="payMsg" hidden>Payment portal connection point — checkout completes here once the portal is connected.</p>
+      </div>
+      <div class="cart-actions">
+        <button type="button" class="btn btn-outline" id="backToCartBtn">Back to Cart</button>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<script>
+var ICONS = {
+  coin: '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#c79a2e"/><circle cx="50" cy="50" r="36" fill="#10263d"/><path d="M26 66 42 40l10 14 7-8 15 20Z" fill="#d6454c"/><text x="50" y="30" text-anchor="middle" fill="#f3e3b3" font-family="Barlow Condensed" font-weight="700" font-size="11" letter-spacing="1">FWF</text></svg>',
+  coinBlue: '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#9aa7b1"/><circle cx="50" cy="50" r="36" fill="#1d5c8a"/><path d="M26 66 42 40l10 14 7-8 15 20Z" fill="#e8eef4"/><text x="50" y="30" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="11" letter-spacing="1">FWF</text></svg>',
+  eagle: '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#9aa7b1"/><circle cx="50" cy="50" r="36" fill="#22303c"/><path d="M18 44c10-8 20-9 32-2 12-7 22-6 32 2-8 2-13 5-17 9l4 13-19-9-19 9 4-13c-4-4-9-7-17-9Z" fill="#c79a2e"/><circle cx="50" cy="46" r="6" fill="#f3e3b3"/></svg>',
+  patch: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 88 16v26c0 24-16 40-38 52C28 82 12 66 12 42V16Z" fill="#2e4a2a" stroke="#c79a2e" stroke-width="4"/><path d="M28 62 43 40l9 12 6-7 14 17Z" fill="#d6454c"/><text x="50" y="32" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="10">MOUNTAIN OF RIGHT</text></svg>',
+  hat: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18 58c0-20 13-32 32-32s32 12 32 32l14 10c2 2 1 6-2 6H6c-3 0-4-4-2-6Z" fill="#2b3644"/><circle cx="50" cy="48" r="13" fill="#1d5c8a"/><path d="M41 54 48 42l5 7 3-3 6 8Z" fill="#d6454c"/></svg>',
+  shirtBlack: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M35 14 16 24 8 46l13 5v37h58V51l13-5-8-22-19-10c-2 6-8 9-15 9s-13-3-15-9Z" fill="#1c2733"/><path d="M36 62 48 44l7 10 5-5 10 13Z" fill="#d6454c"/><text x="50" y="76" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="8.5">MOUNTAIN OF RIGHT</text></svg>',
+  shirtNavy: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M35 14 16 24 8 46l13 5v37h58V51l13-5-8-22-19-10c-2 6-8 9-15 9s-13-3-15-9Z" fill="#173a56"/><text x="50" y="56" text-anchor="middle" fill="#f3e3b3" font-family="Barlow Condensed" font-weight="700" font-size="10.5">HELLO,</text><text x="50" y="70" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="10.5">CITIZEN.</text></svg>',
+  shirtGray: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M35 14 16 24 8 46l13 5v37h58V51l13-5-8-22-19-10c-2 6-8 9-15 9s-13-3-15-9Z" fill="#4a5560"/><text x="50" y="58" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="9.5">FRIDAYS WITH FRANK</text></svg>',
+  mug: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18 28h56v44c0 8-6 14-14 14H32c-8 0-14-6-14-14Z" fill="#10263d"/><path d="M74 36h6a10 10 0 0 1 0 20h-7" fill="none" stroke="#10263d" stroke-width="6"/><text x="46" y="60" text-anchor="middle" fill="#f3e3b3" font-family="Barlow Condensed" font-weight="700" font-size="9">EMPATHETICLESS</text></svg>',
+  mugPatch: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18 28h56v44c0 8-6 14-14 14H32c-8 0-14-6-14-14Z" fill="#10263d" stroke="#10263d" stroke-width="3"/><path d="M74 36h6a10 10 0 0 1 0 20h-7" fill="none" stroke="#10263d" stroke-width="6"/><path d="M46 34l11 7v11c0 8-4.5 12.5-11 16-6.5-3.5-11-8-11-16V41Z" fill="#2e4a2a" stroke="#c79a2e" stroke-width="2.5"/><path d="M38 58 46 47l4.5 5.5 3-3.5L59 58Z" fill="#d6454c"/><text x="46" y="44" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="6.5">MOUNTAIN OF RIGHT</text></svg>',
+  bingo: '<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="12" width="72" height="76" rx="6" fill="#fdfcf8" stroke="#c9cfd6" stroke-width="2"/><text x="50" y="30" text-anchor="middle" fill="#b4232a" font-family="Barlow Condensed" font-weight="700" font-size="12">BODYCAM BINGO</text><g fill="#eef1f4" stroke="#c9cfd6"><rect x="20" y="38" width="18" height="18"/><rect x="41" y="38" width="18" height="18"/><rect x="62" y="38" width="18" height="18"/><rect x="20" y="59" width="18" height="18"/><rect x="62" y="59" width="18" height="18"/></g><rect x="41" y="59" width="18" height="18" fill="#10263d"/><text x="50" y="71" text-anchor="middle" fill="#f3e3b3" font-family="Barlow Condensed" font-weight="700" font-size="7.5">FREE</text></svg>',
+  photo: '<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="12" y="8" width="76" height="84" rx="3" fill="#fdfcf8" stroke="#9aa7b1" stroke-width="2"/><rect x="18" y="14" width="64" height="56" fill="#e8975a"/><rect x="18" y="14" width="64" height="20" fill="#f3c98a"/><circle cx="68" cy="26" r="6" fill="#f7e3ae"/><path d="M18 52 34 36l11 9 9-7 28 14v18H18Z" fill="#8f4a2a"/><path d="M18 58 82 58v12H18Z" fill="#5b4632"/><path d="M44 70 50 58h4l4 12Z" fill="#d9d2c2"/><rect x="45" y="60" width="12" height="6" rx="1.5" fill="#22303c"/><rect x="47" y="57.5" width="8" height="3" rx="1" fill="#b4232a"/><path d="M24 84c6-6 9 3 15-2s8-4 13 0 9-5 14-1" fill="none" stroke="#10263d" stroke-width="2.6" stroke-linecap="round"/><text x="70" y="88" text-anchor="middle" fill="#10263d" font-family="Barlow Condensed" font-weight="700" font-size="6">FRANK SLOUP</text></svg>',
+  sticker: '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="#fdfcf8" stroke="#10263d" stroke-width="3"/><path d="M29 64 44 42l8 11 6-7 13 18Z" fill="#d6454c"/><text x="50" y="34" text-anchor="middle" fill="#10263d" font-family="Barlow Condensed" font-weight="700" font-size="9.5">FRIDAYS WITH FRANK</text></svg>',
+  flag: '<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="12" y="24" width="76" height="52" rx="5" fill="#22303c"/><rect x="12" y="24" width="34" height="26" fill="#10263d"/><rect x="12" y="48" width="76" height="6" fill="#5ea3d4"/><g fill="#fff"><circle cx="20" cy="32" r="2"/><circle cx="29" cy="32" r="2"/><circle cx="38" cy="32" r="2"/><circle cx="20" cy="41" r="2"/><circle cx="29" cy="41" r="2"/><circle cx="38" cy="41" r="2"/></g></svg>',
+  oval: '<svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="50" rx="42" ry="27" fill="#fdfcf8" stroke="#b4232a" stroke-width="3"/><text x="50" y="47" text-anchor="middle" fill="#10263d" font-family="Barlow Condensed" font-weight="700" font-size="11">FRIDAYS</text><text x="50" y="61" text-anchor="middle" fill="#b4232a" font-family="Barlow Condensed" font-weight="700" font-size="11">WITH FRANK</text></svg>',
+  pen: '<svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(38 50 50)"><rect x="44" y="10" width="12" height="62" rx="5" fill="#10263d"/><path d="M44 72h12l-6 16Z" fill="#c79a2e"/><rect x="44" y="22" width="12" height="7" fill="#d6454c"/></g></svg>',
+  tumbler: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 22h40l-4 62a8 8 0 0 1-8 7H42a8 8 0 0 1-8-7Z" fill="#173a56"/><rect x="27" y="14" width="46" height="9" rx="3" fill="#10263d"/><rect x="63" y="5" width="6" height="17" rx="3" fill="#b4232a" transform="rotate(18 66 13)"/><text x="50" y="58" text-anchor="middle" fill="#f3e3b3" font-family="Barlow Condensed" font-weight="700" font-size="11">FWF</text></svg>',
+  hoodie: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 10c10 0 17 7 18 16l14 8 6 22-13 4-3-10v38H28V50l-3 10-13-4 6-22 14-8c1-9 8-16 18-16Z" fill="#2b3644"/><path d="M38 26c2 6 6 9 12 9s10-3 12-9" fill="none" stroke="#c79a2e" stroke-width="3"/><rect x="38" y="66" width="24" height="14" rx="3" fill="#22303c"/><path d="M40 56 48 44l5 7 3-4 8 9Z" fill="#d6454c"/></svg>',
+  bag: '<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="12" y="36" width="76" height="38" rx="16" fill="#3e4c21"/><path d="M34 37c0-10 7-16 16-16s16 6 16 16" fill="none" stroke="#10263d" stroke-width="6"/><rect x="12" y="50" width="76" height="7" fill="#c79a2e"/><text x="50" y="71" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="13">FWF</text></svg>',
+  cooler: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M38 30h24v52a6 6 0 0 1-6 6H44a6 6 0 0 1-6-6Z" fill="#b4232a"/><rect x="41" y="12" width="18" height="20" rx="3" fill="#9aa7b1"/><rect x="41" y="16" width="18" height="4" fill="#7d8891"/><text x="50" y="62" text-anchor="middle" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="11">FWF</text></svg>',
+  candle: '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 10c4.5 5.5 7 9 7 13.5a7 7 0 0 1-14 0C43 19 45.5 15.5 50 10Z" fill="#e8975a"/><ellipse cx="50" cy="24" rx="2.6" ry="4" fill="#f7e3ae"/><rect x="49" y="27" width="2" height="7" fill="#22303c"/><path d="M30 38h40v36a10 10 0 0 1-10 10H40a10 10 0 0 1-10-10Z" fill="#10263d"/><rect x="30" y="38" width="40" height="7" fill="#c79a2e"/><text x="50" y="60" text-anchor="middle" fill="#f3e3b3" font-family="Barlow Condensed" font-weight="700" font-size="11">FWF</text><path d="M37 74 46 62l5 6 3-3.5L61 74Z" fill="#d6454c"/></svg>',
+  gift: '<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="18" y="40" width="64" height="48" rx="4" fill="#173a56"/><rect x="14" y="28" width="72" height="14" rx="4" fill="#10263d"/><rect x="44" y="28" width="12" height="60" fill="#c79a2e"/><path d="M50 28c-8 0-13-4-13-9 0-4 3-7 7-7 5 0 6 5 6 9 0-4 1-9 6-9 4 0 7 3 7 7 0 5-5 9-13 9Z" fill="#b4232a"/></svg>'
+};
+var PRODUCTS = [
+  {name:"Bodycam Bingo Cards", price:10, cat:"home", tile:"t-red", icon:"bingo", note:"Pack of 4 cards — the original. Play along with every Breakdown.", alt:"Bodycam Bingo card — a printed bingo card with a free space in the center"},
+  {name:"Custom Blank Bingo Card", price:null, cat:"home", tile:"t-red", icon:"bingo", isNew:true, note:"A custom blank dry-erase card rides in the bingo pack. Buyers write in their own squares, wipe it clean, and play it again on the next episode.", alt:"Blank Bodycam Bingo card with empty squares, ready to fill in, wipe clean, and play again"},
+  {name:"Signed Photo", price:10, cat:"home", tile:"t-gold", icon:"photo", img:"images/img-5-1159a4a8388d.webp", note:"Signed by Frank — add your message and he'll handwrite it.", alt:"Signed photo print of a desert mountain scene at sunset, with Frank's signature along the bottom"},
+  {name:"The Collectible Postcard Pack", price:null, cat:"home", tile:"t-gold", isNew:true, imgs:[{src:"images/img-3-723729c0e06f.png", alt:"The December member postcard shown as a printed card on a wooden desk — a saguaro cactus wrapped in Christmas lights with a red bow, red mesas behind it, under a red Fridays With Frank banner"},{src:"images/img-4-3099da02917c.png", alt:"The Christmas in July postcard shown as a printed card on a wooden desk — a saguaro cactus wearing a Santa hat under a blazing summer sun, red mesas behind it, above a Fridays With Frank banner with holly berries"}], note:"The December card and the Christmas in July card, sold as a buyable collectible pack — the Mountain of Right and Body Cam Bingo fronts complete the pack. A few code cards hide inside the packs: most give a discount, some give a free item, and a rare few give the top prize.", alt:"The collectible postcard pack — the December postcard and the Christmas in July postcard, shown side by side"},
+  {name:"The Phrase Card", price:null, cat:"home", tile:"t-green", isNew:true, duoFit:"contain", imgs:[{src:"images/img-6-bffb11477ad3.png", alt:"The front of the phrase card — the Fridays With Frank badge, green mountains and pine trees under a red sun inside an olive shield outline"},{src:"images/img-7-d2e0cd55791f.png", alt:"The back of the phrase card — a checklist of Frank’s six phrases, Hello Citizen, Mountain of Right, Valley of Wrong, Slow Learning Curve, Empatheticless, and Accountability Attack, each with an empty checkbox, and a blank line at the bottom for handwriting"}], note:"All six of Frank’s phrases on one collectible checklist card — check each one off as he says it, with room at the bottom for his handwriting.", alt:"The phrase card — front and back shown side by side"},
+  {name:"The $50 Gift Set", price:50, cat:"home", tile:"t-red", icon:"gift", isNew:true, note:"Bingo cards, the phrase card, a sticker, and a coin in one box — priced right at the $50 line, so the set ships free.", alt:"Gift box tied with a ribbon — the gift set of bingo cards, phrase card, sticker, and coin"},
+  {name:"Patch Challenge Coin – Blue Variant", price:25, cat:"coins", tile:"t-blue", icon:"coinBlue", note:"Clipboard Frank on one side, the Mountain of Right on the other.", alt:"Blue and silver challenge coin with the Mountain of Right design and FWF lettering"},
+  {name:"Challenge Coin: Mountain of Right – Valley of Wrong", price:20, cat:"coins", tile:"t-navy", icon:"coin", note:"The Mountain of Right on one face, the Valley of Wrong on the other.", alt:"Gold and navy challenge coin showing red mountains and FWF lettering"},
+  {name:"Fridays With Frank Patch Challenge Coin", price:20, cat:"coins", tile:"t-green", icon:"coin", note:"The patch design, struck as a coin.", alt:"Gold and navy challenge coin struck with the Fridays With Frank patch design"},
+  {name:"FWF DRE Eagle Challenge Coin", price:20, cat:"coins", tile:"t-sand", icon:"eagle", note:"Clipboard Frank on the heads side, the Drug Recognition Expert Eagle on the tails.", alt:"Silver challenge coin with a gold Drug Recognition Expert eagle spread across the face"},
+  {name:"Fridays With Frank Patch", price:10, cat:"coins", tile:"t-green", icon:"patch", note:"The Mountain of Right shield patch.", alt:"Shield-shaped green patch reading Mountain of Right, with red mountains below the words"},
+  {name:"Collectible Patch Series", price:null, cat:"coins", tile:"t-green", icon:"patch", isNew:true, note:"A numbered collectible patch series, released in order. Members get first shot at every number before the public sale opens.", alt:"Shield-shaped green patch from the numbered collectible patch series, reading Mountain of Right with red mountains below the words"},
+  {name:"Frank Sloup Badge Hat", price:30, cat:"apparel", tile:"t-navy", icon:"hat", note:"The badge hat Frank wears on camera.", alt:"Dark cap with a round badge emblem and red mountain design on the front"},
+  {name:"Trucker Hat", price:null, cat:"apparel", tile:"t-sand", icon:"hat", isNew:true, note:"Mesh back, badge front — built for Arizona heat.", alt:"Trucker hat with a mesh back and the Fridays With Frank badge on the front"},
+  {name:"Fridays With Frank Hat", price:30, cat:"apparel", tile:"t-sand", icon:"hat", note:"The Fridays With Frank hat.", alt:"Dark cap with a round emblem and red mountain design on the front"},
+  {name:"Fridays With Frank Patch Hat", price:30, cat:"apparel", tile:"t-blue", icon:"hat", note:"Patch front and center.", alt:"Dark cap with the Mountain of Right patch emblem front and center"},
+  {name:"Men's Mountain of Right T-shirt", price:30, cat:"apparel", tile:"t-red", icon:"shirtBlack", note:"Climb the Mountain of Right. Stay out of the Valley of Wrong.", alt:"Black men's t-shirt with red mountains and the words Mountain of Right across the chest"},
+  {name:"Women's Mountain Of Right T-Shirt", price:30, cat:"apparel", tile:"t-red", icon:"shirtBlack", note:"The Mountain of Right, women's cut.", alt:"Black women's t-shirt with red mountains and the words Mountain of Right across the chest"},
+  {name:"Men's “Hello Citizen” Shirt", price:30, cat:"apparel", tile:"t-blue", icon:"shirtNavy", note:"HELLO, CITIZEN. — the greeting that starts it all.", alt:"Navy men's t-shirt reading Hello, Citizen. in gold and white letters"},
+  {name:"Women's “Hello Citizen” Shirt", price:30, cat:"apparel", tile:"t-blue", icon:"shirtNavy", note:"HELLO, CITIZEN. — women's cut.", alt:"Navy women's t-shirt reading Hello, Citizen. in gold and white letters"},
+  {name:"Men's Fridays With Frank T-Shirt", price:30, cat:"apparel", tile:"t-navy", icon:"shirtGray", note:"The show name, plain and proud.", alt:"Gray men's t-shirt reading Fridays With Frank across the chest"},
+  {name:"Women's Fridays With Frank T-shirt", price:30, cat:"apparel", tile:"t-navy", icon:"shirtGray", note:"The show name, women's cut.", alt:"Gray women's t-shirt reading Fridays With Frank across the chest"},
+  {name:"Hoodie", price:null, cat:"apparel", tile:"t-navy", icon:"hoodie", isNew:true, note:"For cold desert mornings, on patrol and on the couch.", alt:"Hoodie with the Fridays With Frank design on the front"},
+  {name:"Gear Bag", price:null, cat:"apparel", tile:"t-sand", icon:"bag", isNew:true, note:"One bag for the range, the road, and the gym.", alt:"Gear bag with FWF lettering on the side"},
+  {name:"FWF Empatheticless Mug", price:18, cat:"home", tile:"t-navy", icon:"mug", note:"EMPATHETICLESS. For the coffee of a man with no empathy left to give.", alt:"Navy mug reading Empatheticless in gold letters"},
+  {name:"FWF Patch Mug", price:18, cat:"home", tile:"t-sand", icon:"mugPatch", note:"The Mountain of Right patch on your morning mug.", alt:"White mug with the green Mountain of Right shield patch printed on the side"},
+  {name:"Scented Candle", price:null, cat:"home", tile:"t-gold", icon:"candle", isNew:true, note:"For the desk, the den, and Friday nights in — a little light for the Mountain of Right.", alt:"Scented candle in a navy jar with a gold band and a lit flame, printed with FWF lettering and red mountains on the front"},
+  {name:"Insulated Tumbler", price:null, cat:"home", tile:"t-blue", icon:"tumbler", isNew:true, note:"Cold drinks stay cold through a whole shift — and a whole episode.", alt:"Insulated tumbler with a lid and straw, printed with FWF lettering"},
+  {name:"Can Cooler", price:null, cat:"home", tile:"t-blue", icon:"cooler", isNew:true, note:"Keeps a can cold from the first stop to the last.", alt:"Can cooler sleeve holding a can, printed with FWF lettering"},
+  {name:"FWF Car Sticker", price:5, cat:"small", tile:"t-red", icon:"sticker", note:"For the back window — so the car behind knows.", alt:"Round sticker reading Fridays With Frank, with red mountains below the words"},
+  {name:"FWF Blue Line Flag Sticker", price:5, cat:"small", tile:"t-blue", icon:"flag", note:"The blue line flag, FWF style.", alt:"Blue line flag sticker — a dark flag with one blue stripe and white stars"},
+  {name:"Fridays With Frank Patch Sticker", price:5, cat:"small", tile:"t-green", icon:"sticker", note:"The patch, as a sticker.", alt:"Round sticker reading Fridays With Frank, with red mountains below the words"},
+  {name:"Fridays With Frank Oval Sticker", price:5, cat:"small", tile:"t-gold", icon:"oval", note:"The classic oval.", alt:"Oval sticker reading Fridays With Frank in navy and red letters"},
+  {name:"Fridays With Frank Pen", price:3, cat:"small", tile:"t-sand", icon:"pen", note:"For signing citations — or bingo cards.", alt:"Navy pen with a red band and gold tip, printed with Fridays With Frank"},
+  {name:"Premium Metal Pen", price:null, cat:"small", tile:"t-navy", icon:"pen", isNew:true, note:"A step up from the everyday pen — weighty, metal, and made to keep.", alt:"Premium metal pen printed with Fridays With Frank"},
+];
+var grid = document.getElementById("productGrid");
+var countLine = document.getElementById("countLine");
+function renderProducts(filter){
+  var shown = PRODUCTS.filter(function(p){ return filter==="all" || p.cat===filter; });
+  grid.innerHTML = shown.map(function(p){
+    var idx = PRODUCTS.indexOf(p);
+    var newTag = p.isNew ? '<span class="new-tag">New</span>' : '';
+    var priceTag = (p.price!=null) ? '<span class="price-tag">$'+p.price+'</span>' : '';
+    var soldTag = p.soldOut ? '<span class="soldout-tag">Sold Out</span>' : '';
+    var tile;
+    if(p.imgs){
+      tile = '<div class="p-tile '+p.tile+' has-duo'+(p.duoFit==='contain'?' contain':'')+'">'
+        + p.imgs.map(function(im){ return '<img src="'+im.src+'" alt="'+im.alt+'" loading="lazy">'; }).join("")
+        + newTag + priceTag + '</div>';
+    } else if(p.img){
+      tile = '<div class="p-tile '+p.tile+' has-photo"><img class="p-photo" src="'+p.img+'" alt="'+p.alt+'" loading="lazy">'
+        + soldTag + newTag + priceTag + '</div>';
+    } else {
+      tile = '<div class="p-tile '+p.tile+'" role="img" aria-label="'+p.alt+'">'+ICONS[p.icon]
+        + soldTag + newTag + priceTag + '</div>';
+    }
+    return '<article class="p-card'+(p.soldOut?' soldout':'')+'">'
+      + tile
+      + '<div class="p-body"><h3>'+p.name+'</h3><p class="note">'+p.note+'</p>'
+      + (p.price!=null ? '<div class="price">$'+p.price+'.00</div>' : '')
+      + '<p class="ship-note">Free shipping at $50 &middot; All sales final &middot; Order by Dec 10 for Christmas</p>'
+      + (p.price!=null ? '<button type="button" class="btn btn-navy btn-sm add-btn" data-add="'+idx+'"'+(p.soldOut?' disabled':'')+'>Add to Cart</button>' : '')
+      + '</div></article>';
+  }).join("");
+  countLine.textContent = "Showing " + shown.length + " of " + PRODUCTS.length + " products";
+  grid.querySelectorAll("[data-add]").forEach(function(btn){
+    btn.addEventListener("click", function(){ addToCart(parseInt(btn.getAttribute("data-add"),10)); });
+  });
+}
+renderProducts("all");
+document.querySelectorAll(".filters button").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    document.querySelectorAll(".filters button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true");
+    renderProducts(btn.getAttribute("data-filter"));
+  });
+});
+
+/* ---- On-page cart (in-memory for this visit; checkout ends at the payment portal slot) ---- */
+var cart = {}; /* product index -> quantity */
+var drawer = document.getElementById("cartDrawer");
+var overlay = document.getElementById("cartOverlay");
+var cartView = document.getElementById("cartView");
+var checkoutView = document.getElementById("checkoutView");
+function money(n){ return "$" + n.toFixed(2); }
+function cartTotals(){
+  var count = 0, subtotal = 0;
+  Object.keys(cart).forEach(function(k){ count += cart[k]; subtotal += cart[k] * PRODUCTS[k].price; });
+  var freeShip = subtotal >= 50;
+  return {count:count, subtotal:subtotal, freeShip:freeShip, total:subtotal};
+}
+function shipLabel(t){ return t.subtotal===0 ? "—" : (t.freeShip ? "Free" : "Calculated at checkout"); }
+function renderCart(){
+  var t = cartTotals();
+  document.getElementById("cartCount").textContent = t.count;
+  document.getElementById("cartTotal").textContent = money(t.subtotal);
+  var lines = document.getElementById("cartLines");
+  var sums = document.getElementById("cartSums");
+  var keys = Object.keys(cart);
+  if(!keys.length){
+    lines.innerHTML = '<p class="cart-empty">Your cart is empty.</p>';
+    sums.hidden = true;
+  } else {
+    sums.hidden = false;
+    lines.innerHTML = keys.map(function(k){
+      var p = PRODUCTS[k];
+      return '<div class="cart-line"><div><b>'+p.name+'</b><div class="qty-row">'
+        + '<button type="button" class="qty-btn" data-dec="'+k+'" aria-label="Remove one '+p.name+'">−</button>'
+        + '<span class="qty-num" aria-label="Quantity">'+cart[k]+'</span>'
+        + '<button type="button" class="qty-btn" data-inc="'+k+'" aria-label="Add one '+p.name+'">+</button>'
+        + '<button type="button" class="remove-btn" data-remove="'+k+'">Remove</button></div></div>'
+        + '<div class="cl-price">'+money(p.price*cart[k])+'</div></div>';
+    }).join("");
+    lines.querySelectorAll("[data-inc]").forEach(function(b){ b.addEventListener("click", function(){ cart[b.getAttribute("data-inc")]++; renderCart(); }); });
+    lines.querySelectorAll("[data-dec]").forEach(function(b){ b.addEventListener("click", function(){ var k=b.getAttribute("data-dec"); cart[k]--; if(cart[k]<=0) delete cart[k]; renderCart(); }); });
+    lines.querySelectorAll("[data-remove]").forEach(function(b){ b.addEventListener("click", function(){ delete cart[b.getAttribute("data-remove")]; renderCart(); }); });
+  }
+  document.getElementById("sumSubtotal").textContent = money(t.subtotal);
+  document.getElementById("sumShipping").textContent = shipLabel(t);
+  document.getElementById("sumTotal").textContent = money(t.total);
+  document.getElementById("shipNote").textContent = t.freeShip
+    ? "Free shipping applied — your order is $50 or more. All sales final."
+    : (t.subtotal>0 ? "Add " + money(50 - t.subtotal) + " more for free shipping. All sales final." : "Free shipping at $50. All sales final.");
+  document.getElementById("toCheckoutBtn").disabled = !keys.length;
+  /* Checkout view mirrors the same totals */
+  document.getElementById("checkoutLines").innerHTML = keys.map(function(k){
+    var p = PRODUCTS[k];
+    return '<div class="cart-line"><div><b>'+p.name+'</b><div class="cart-note" style="margin:2px 0 0">Qty '+cart[k]+' · '+money(p.price)+' each</div></div><div class="cl-price">'+money(p.price*cart[k])+'</div></div>';
+  }).join("");
+  document.getElementById("coSubtotal").textContent = money(t.subtotal);
+  document.getElementById("coShipping").textContent = shipLabel(t);
+  document.getElementById("coTotal").textContent = money(t.total);
+  document.getElementById("payTotal").textContent = money(t.total);
+}
+function addToCart(idx){ cart[idx] = (cart[idx]||0) + 1; renderCart(); openCart(); }
+function openCart(){
+  cartView.hidden = false; checkoutView.hidden = true;
+  document.getElementById("cartTitle").textContent = "Your Cart";
+  drawer.setAttribute("aria-hidden","false");
+  requestAnimationFrame(function(){ drawer.classList.add("open"); overlay.classList.add("open"); });
+  document.getElementById("cartCloseBtn").focus();
+}
+function closeCart(){
+  drawer.classList.remove("open"); overlay.classList.remove("open");
+  drawer.setAttribute("aria-hidden","true");
+  document.getElementById("cartOpenBtn").focus();
+}
+document.getElementById("cartOpenBtn").addEventListener("click", openCart);
+document.getElementById("cartCloseBtn").addEventListener("click", closeCart);
+document.getElementById("keepShoppingBtn").addEventListener("click", closeCart);
+overlay.addEventListener("click", closeCart);
+document.addEventListener("keydown", function(e){ if(e.key==="Escape" && drawer.classList.contains("open")) closeCart(); });
+document.getElementById("toCheckoutBtn").addEventListener("click", function(){
+  renderCart(); cartView.hidden = true; checkoutView.hidden = false;
+  document.getElementById("payMsg").hidden = true;
+  document.getElementById("cartTitle").textContent = "Checkout";
+});
+document.getElementById("backToCartBtn").addEventListener("click", function(){
+  checkoutView.hidden = true; cartView.hidden = false;
+  document.getElementById("cartTitle").textContent = "Your Cart";
+});
+document.getElementById("payBtn").addEventListener("click", function(){
+  document.getElementById("payMsg").hidden = false;
+});
+renderCart();
+</script>
+<style id="spacing-fix-edge">
+/* Restore the phone side inset on the strip, and keep ribbon phrases on one line. */
+@media (max-width: 720px) {
+  .strip-in { padding: 14px 16px !important; }
+}
+@media (min-width: 721px) {
+  .ribbon-in > span { white-space: nowrap !important; }
+}
+@media (min-width: 721px) and (max-width: 820px) {
+  .ribbon-in {
+    display: grid !important;
+    grid-template-columns: repeat(3, max-content) !important;
+    justify-content: center !important;
+    justify-items: center !important;
+    column-gap: 28px !important;
+    row-gap: 8px !important;
+  }
+  .ribbon-in > span { white-space: nowrap !important; }
+}
+</style>
+<style id="spacing-fix-strip">
+/* Align the store strip with the page inset, and use two even columns on laptop so the notes stay readable. */
+@media (min-width: 721px) {
+  .strip-in { padding-left: 20px !important; padding-right: 20px !important; }
+}
+@media (min-width: 861px) {
+  .strip-in {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 18px 48px !important;
+    align-items: start !important;
+  }
+  .strip .item { align-items: flex-start !important; }
+}
+</style>
+<style id="spacing-fix-phrase">
+/* Keep the phrase note from leaving a short leftover line on tablet and laptop. */
+.phrase-note p { text-wrap: balance; }
+</style>
+<style id="spacing-fix-ribbon-phone">
+/* Smallest phones: six phrases wrap as three and three. Mid phone: two and two and two, with no leftover phrase alone. */
+@media (max-width: 339px) {
+  .ribbon-in { font-size: 12px !important; letter-spacing: .01em !important; gap: 5px 6px !important; padding: 0 !important; }
+  .ribbon-in > span { white-space: nowrap !important; }
+}
+@media (min-width: 431px) and (max-width: 519px) {
+  .ribbon-in {
+    width: min(100%, 400px) !important;
+    max-width: 400px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+</style>
+
+<style id="spacing-fix-nav-small">
+/* Smallest phones: four menu buttons sit in two even rows so the labels do not crowd. */
+@media (max-width: 389px) {
+  .nav-links {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+  .nav-links a {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+    font-size: 16px !important;
+    padding: 10px 8px !important;
+    white-space: nowrap !important;
+  }
+}
+</style>
+
+<style id="spacing-fix-strip-balance">
+/* Laptop widths where a strip sentence would leave one word alone: wrap it evenly instead. */
+@media (min-width: 861px) and (max-width: 1059px) {
+  .strip .item span { text-wrap: balance; }
+}
+</style>
+<style id="spacing-fix-filters-small">
+/* Smallest phones: category labels stay on one line so the filter buttons stay the same height. */
+@media (max-width: 359px) {
+  .filters button {
+    white-space: nowrap !important;
+    font-size: 14px !important;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+  }
+}
+</style>
+<style id="spacing-fix-meta-small">
+/* Smallest phones: each install detail stacks its label above the value, so labels never break mid-word. */
+@media (max-width: 359px) {
+  .x-meta, .x-meta tbody, .x-meta tr, .x-meta td { display: block !important; width: 100% !important; box-sizing: border-box !important; }
+  .x-meta tr { padding: 10px 14px !important; }
+  .x-meta td { padding: 0 !important; }
+  .x-meta td:first-child { margin-bottom: 2px !important; overflow-wrap: normal !important; word-break: normal !important; }
+  .x-meta td:last-child { overflow-wrap: break-word !important; }
+}
+</style>
+</body>
+</html>
