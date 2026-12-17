@@ -940,5 +940,43 @@ renderCart();
   }
 }
 </style>
+
+<style id="spacing-fix-nav-small">
+/* Smallest phones: four menu buttons sit in two even rows so the labels do not crowd. */
+@media (max-width: 389px) {
+  .nav-links {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+  .nav-links a {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+    font-size: 16px !important;
+    padding: 10px 8px !important;
+    white-space: nowrap !important;
+  }
+}
+</style>
+
+<style id="spacing-fix-strip-balance">
+/* Laptop widths where a strip sentence would leave one word alone: wrap it evenly instead. */
+@media (min-width: 861px) and (max-width: 1059px) {
+  .strip .item span { text-wrap: balance; }
+}
+</style>
+<style id="spacing-fix-filters-small">
+/* Smallest phones: category labels stay on one line so the filter buttons stay the same height. */
+@media (max-width: 359px) {
+  .filters button {
+    white-space: nowrap !important;
+    font-size: 14px !important;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+  }
+}
+</style>
 </body>
 </html>
