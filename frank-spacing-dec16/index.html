@@ -280,6 +280,21 @@
     padding: 8px 14px !important;
     white-space: nowrap !important;
   }
+  .brand {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    justify-content: flex-start !important;
+    margin-right: 0 !important;
+    min-width: 0 !important;
+  }
+  .nav-in > .btn {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+  }
+  .nav-links { grid-row: 2 !important; }
+  .filters { justify-content: flex-start !important; }
+
   .hero-facts {
     display: grid !important;
     grid-template-columns: 1fr !important;
@@ -360,6 +375,96 @@
 }
 @media (max-width: 720px) {
   .hero-facts { grid-template-columns: 1fr !important; }
+}
+</style>
+
+
+<style id="spacing-fix-mid">
+@media (min-width: 721px) and (max-width: 980px) {
+  .nav-in { flex-wrap: nowrap !important; gap: 8px !important; padding-left: 16px !important; padding-right: 16px !important; }
+  .nav-links { flex-wrap: nowrap !important; margin-left: auto !important; }
+  .nav-links a { padding: 8px 7px !important; font-size: 15px !important; white-space: nowrap !important; }
+  .nav-in > .btn { flex: none !important; white-space: nowrap !important; }
+  .brand b { font-size: 20px !important; }
+}
+
+</style>
+<style id="spacing-fix-cards">
+/* Even card rows. Content and design stay as made. */
+@media (min-width: 721px) {
+  .x-grid {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    gap: 18px !important;
+  }
+  .x-grid > .x-card {
+    box-sizing: border-box !important;
+    flex: 1 1 calc((100% - 36px) / 3) !important;
+    max-width: calc((100% - 36px) / 3) !important;
+  }
+}
+@media (min-width: 1100px) {
+  .x-grid > .x-card {
+    flex: 1 1 calc((100% - 54px) / 4) !important;
+    max-width: calc((100% - 54px) / 4) !important;
+  }
+  #members-levels .x-grid > .x-card {
+    flex: 1 1 calc((100% - 36px) / 3) !important;
+    max-width: calc((100% - 36px) / 3) !important;
+  }
+  #optional-upgrades .x-grid > .x-card {
+    flex: 1 1 calc((100% - 36px) / 3) !important;
+    max-width: calc((100% - 36px) / 3) !important;
+  }
+}
+@media (min-width: 861px) {
+  .strip span { font-size: 13.5px !important; }
+  .strip-in { gap: 12px !important; }
+}
+</style>
+
+
+<style id="spacing-fix-small">
+@media (min-width: 721px) {
+  #install-free-site .x-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    justify-content: stretch !important;
+  }
+  #install-free-site .x-grid > div {
+    max-width: none !important;
+    flex: none !important;
+  }
+}
+@media (max-width: 380px) {
+  .brand b { font-size: 18px !important; white-space: nowrap !important; }
+  .brand small { white-space: nowrap !important; }
+  .nav-links a { font-size: 13.5px !important; padding: 8px 2px !important; white-space: nowrap !important; }
+  .nav-in > .btn { padding: 8px 10px !important; }
+}
+</style>
+
+
+<style id="spacing-fix-last">
+/* Leftover filter lines up with the column above it. Last membership row is centered. */
+@media (max-width: 720px) {
+  .filters { justify-content: flex-start !important; }
+}
+@media (min-width: 721px) {
+  #membership .idea-grid {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    gap: 18px !important;
+  }
+  #membership .idea-grid > .idea {
+    box-sizing: border-box !important;
+    flex: 0 1 calc((100% - 36px) / 3) !important;
+    max-width: calc((100% - 36px) / 3) !important;
+  }
 }
 </style>
 
