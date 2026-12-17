@@ -1104,5 +1104,20 @@ renderCart();
 /* Keep the phrase note from leaving a short leftover line on tablet and laptop. */
 .phrase-note p { text-wrap: balance; }
 </style>
+<style id="spacing-fix-ribbon-phone">
+/* Smallest phones: six phrases wrap as three and three. Mid phone: two and two and two, with no leftover phrase alone. */
+@media (max-width: 339px) {
+  .ribbon-in { font-size: 12px !important; letter-spacing: .01em !important; gap: 5px 6px !important; padding: 0 !important; }
+  .ribbon-in > span { white-space: nowrap !important; }
+}
+@media (min-width: 431px) and (max-width: 519px) {
+  .ribbon-in {
+    width: min(100%, 400px) !important;
+    max-width: 400px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+</style>
 </body>
 </html>

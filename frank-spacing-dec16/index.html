@@ -911,5 +911,34 @@ renderCart();
   .strip .item { align-items: flex-start !important; }
 }
 </style>
+<style id="spacing-fix-ribbon-phone">
+/* Phone and small tablet: five gift phrases wrap as three then two, with no leftover phrase alone. */
+@media (max-width: 739px) {
+  .ribbon-in {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    width: min(100%, 390px) !important;
+    max-width: 390px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    gap: 6px 10px !important;
+    font-size: 16px !important;
+    letter-spacing: .03em !important;
+    padding: 0 4px !important;
+    box-sizing: border-box !important;
+  }
+  .ribbon-in > span { white-space: nowrap !important; }
+}
+@media (max-width: 359px) {
+  .ribbon-in {
+    font-size: 13px !important;
+    letter-spacing: .02em !important;
+    gap: 5px 8px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+</style>
 </body>
 </html>
