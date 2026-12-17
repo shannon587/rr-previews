@@ -896,5 +896,20 @@ renderCart();
   }
 }
 </style>
+<style id="spacing-fix-strip">
+/* Align the store strip with the page inset, and use two even columns on laptop so the notes stay readable. */
+@media (min-width: 721px) {
+  .strip-in { padding-left: 20px !important; padding-right: 20px !important; }
+}
+@media (min-width: 861px) {
+  .strip-in {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 18px 48px !important;
+    align-items: start !important;
+  }
+  .strip .item { align-items: flex-start !important; }
+}
+</style>
 </body>
 </html>
