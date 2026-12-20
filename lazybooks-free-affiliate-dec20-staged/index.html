@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" class="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Chris Koerner, Playmakers and LazyBooks | A page from Shannon Watson (draft)</title>
+<link rel="icon" href="assets/lazybooks-emerald.svg">
+<style>
+@font-face{font-family:"Inter Variable";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/inter-latin-wght-normal-Dx4kXJAl.woff2) format("woff2")}
+@font-face{font-family:"Oxanium Variable";font-style:normal;font-weight:200 800;font-display:swap;src:url(assets/oxanium-latin-wght-normal-BwpvAp5U.woff2) format("woff2")}
+:root{--bg:#fff;--fg:oklch(14.8% .004 228.8);--primary:oklch(59.6% .145 163.225);--primary-fg:#fbfcfc;--success:oklch(53% .145 163.225);--muted:oklch(95.3% .002 197.1);--muted-fg:oklch(52% .021 213.5);--border:oklch(92.5% .005 214.3);--sidebar:oklch(96.7% .002 197.1);--emerald-50:oklch(97.9% .021 166.1);--radius:.625rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Inter Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:19px;line-height:1.6;-webkit-text-size-adjust:100%}
+h1,h2,h3,.brand{font-family:"Oxanium Variable","Inter Variable",sans-serif;letter-spacing:-.02em}
+a{color:var(--success)}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+.draft{background:var(--emerald-50);border-bottom:1px solid var(--border);color:var(--fg);font-size:16px;text-align:center;padding:.6rem 1rem}
+header.top{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--border);background:rgba(255,255,255,.85);backdrop-filter:blur(12px)}
+header.top nav{height:4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;font-size:1.3rem;color:var(--fg);text-decoration:none;white-space:nowrap}
+.brand img{width:30px;height:30px}
+.brand b{font-weight:800}
+.navlinks{display:flex;gap:.25rem;align-items:center}
+.navlinks a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:48px;color:var(--fg);text-decoration:none;font-size:16px;font-weight:500;padding:0 .75rem;border-radius:.5rem}
+.navlinks a:hover{background:var(--muted)}
+section{padding:4.5rem 0}
+section.alt{background:var(--sidebar);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.hero{padding:4.5rem 0 4rem}
+.eyebrow{margin:0;font-size:16px;font-weight:600;color:var(--success)}
+h1{margin:.75rem 0 0;font-size:clamp(2.4rem,6vw,4.25rem);line-height:1.02;font-weight:700;max-width:56rem;text-wrap:balance}
+h2{margin:.6rem 0 0;font-size:clamp(1.9rem,4vw,3rem);line-height:1.12;font-weight:700;max-width:48rem;text-wrap:balance}
+h3{margin:0;font-size:1.45rem;line-height:1.25;font-weight:700}
+.lead{margin:1.4rem 0 0;font-size:1.2rem;color:var(--muted-fg);max-width:44rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:3rem;padding:0 1.5rem;border-radius:.5rem;font-weight:500;font-size:1.05rem;text-decoration:none;white-space:nowrap}
+.btn.primary{background:var(--primary);color:var(--primary-fg)}
+.btn.outline{border:1px solid var(--border);color:var(--fg);background:#fff}
+.grid{display:grid;gap:1.25rem;margin-top:2.25rem}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:#fff;border-radius:1rem;box-shadow:0 0 0 1px rgba(20,22,23,.1);padding:1.6rem 1.5rem;display:flex;flex-direction:column;gap:.75rem}
+.card p{margin:0}
+.card .tag{align-self:flex-start;font-size:14px;font-weight:600;color:var(--success);background:var(--emerald-50);border-radius:999px;padding:.15rem .7rem}
+.card ul{margin:0;padding-left:1.2rem}
+.card li{margin:.3rem 0}
+.card .btn{align-self:flex-start;margin-top:auto}
+.steps{counter-reset:s;list-style:none;margin:2.25rem 0 0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.steps li{background:#fff;border-radius:1rem;box-shadow:0 0 0 1px rgba(20,22,23,.1);padding:1.5rem}
+.steps li::before{counter-increment:s;content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;border-radius:999px;background:var(--primary);color:#fff;font-weight:700;margin-bottom:.75rem}
+.steps h3{font-size:1.25rem}
+.steps p{margin:.4rem 0 0;color:var(--muted-fg)}
+.story{max-width:46rem}
+.story p{margin:1.1rem 0 0;font-size:1.12rem}
+.quote{margin:1.75rem 0 0;padding:1.1rem 1.4rem;border-left:4px solid var(--primary);background:var(--emerald-50);border-radius:0 .75rem .75rem 0;font-size:1.15rem}
+.quote cite{display:block;margin-top:.5rem;font-style:normal;font-size:16px;color:var(--muted-fg)}
+.timeline{list-style:none;margin:2.25rem 0 0;padding:0;display:grid;gap:0}
+.timeline li{display:grid;grid-template-columns:11rem 1fr;gap:1.25rem;padding:1.1rem 0;border-top:1px solid var(--border)}
+.timeline li:last-child{border-bottom:1px solid var(--border)}
+.timeline .when{font-weight:700;color:var(--success);font-family:"Oxanium Variable",sans-serif;font-size:1.15rem}
+.timeline p{margin:0}
+.note{margin-top:2rem;font-size:16px;color:var(--muted-fg)}
+.price{font-family:"Oxanium Variable",sans-serif;font-size:3rem;font-weight:700;line-height:1}
+footer{border-top:1px solid var(--border);padding:2.5rem 0;color:var(--muted-fg);font-size:16px}
+footer .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center}
+@media (max-width:860px){.grid.three,.steps{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr}}
+@media (max-width:640px){
+ body{font-size:18px}
+ section{padding:3.25rem 0}
+ .hero{padding:2.75rem 0 3rem}
+ .navlinks a.hide-sm{display:none}
+ .btn{width:100%}
+ .timeline li{grid-template-columns:1fr;gap:.25rem}
+ .card .btn{align-self:stretch}
+}
+</style>
+</head>
+<body>
+<div class="draft">Draft for Shannon's review only. Nothing has been sent to Chris or anyone. Not on any live site.</div>
+<header class="top">
+ <nav class="wrap" aria-label="Main">
+  <a class="brand" href="#top"><img src="assets/lazybooks-emerald.svg" alt=""><span><b>lazy</b>books</span></a>
+  <div class="navlinks">
+   <a class="hide-sm" href="#lazybooks">LazyBooks</a>
+   <a class="hide-sm" href="#playmakers">Playmakers</a>
+   <a href="#story">My story</a>
+  </div>
+ </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <p class="eyebrow">From Shannon Watson, a friend of Chris Koerner</p>
+  <h1>Chris Koerner Builds Things Worth Sharing.</h1>
+  <p class="lead">This page is my thank-you to Chris. It highlights Playmakers, the community that helped me build my businesses, and LazyBooks, his bookkeeping app for people who'd rather do literally anything else. I share both because I use and believe in what he builds.</p>
+  <div class="btns">
+   <a class="btn primary" href="https://lazybooks.com?fpr=shannon-b9e789" target="_blank" rel="noopener">See LazyBooks</a>
+   <a class="btn outline" href="https://playmakersai.com/" target="_blank" rel="noopener">See Playmakers</a>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="lazybooks">
+ <div class="wrap">
+  <p class="eyebrow">LazyBooks</p>
+  <h2>AI Does Your Books. You Just Approve Them.</h2>
+  <p class="lead">Accounting software for people who'd rather do literally anything else. Categorize your transactions, get your profit and loss, and get back to work.</p>
+  <div class="grid three">
+   <div class="card"><span class="tag">One price</span><h3>$19 a month</h3><p>One plan for up to 3 businesses, with every feature and no tiers. The first 30 days are free, and you can cancel anytime.</p></div>
+   <div class="card"><span class="tag">Bank sync</span><h3>Connect your bank and cards</h3><p>Your transactions come in on their own, through Plaid. LazyBooks never sees your password.</p></div>
+   <div class="card"><span class="tag">AI</span><h3>Approve in one click</h3><p>Each transaction arrives with a suggested category. Approve them in one click, and rules handle the repeats.</p></div>
+  </div>
+  <ol class="steps">
+   <li><h3>Connect your bank and cards</h3><p>Your transactions come in on their own, with up to two years of history.</p></li>
+   <li><h3>Approve what LazyBooks suggests</h3><p>Each transaction arrives with a category. Approve them in one click.</p></li>
+   <li><h3>See how your business is doing</h3><p>Your profit, cash, and unpaid invoices stay up to date, ready for you and your accountant.</p></li>
+  </ol>
+  <div class="btns"><a class="btn primary" href="https://lazybooks.com?fpr=shannon-b9e789" target="_blank" rel="noopener">Start 30 days free at lazybooks.com</a></div>
+  <p class="note">Wording, prices and steps above are taken from the live LazyBooks site, lazybooks.com, as seen December 17, 2026.</p>
+ </div>
+</section>
+
+<section id="playmakers">
+ <div class="wrap">
+  <p class="eyebrow">Playmakers</p>
+  <h2>Where I Learned to Build With AI.</h2>
+  <p class="lead">Playmakers AI is Chris's community for people who want to become AI consultants or start an AI implementation agency. I went through the Playmakers modules while building my own businesses.</p>
+  <div class="grid two">
+   <div class="card"><span class="tag">What it is</span><h3>Playmakers AI</h3><p>Learn how to become an AI consultant or start your own AI implementation agency, with weekly expert calls and proven strategies to find clients.</p><a class="btn outline" href="https://playmakersai.com/" target="_blank" rel="noopener">Visit playmakersai.com</a></div>
+   <div class="card"><span class="tag">What it did for me</span><h3>My businesses</h3><p>Through Playmakers I planned and built my businesses under Ensign Universal Solutions LLC: Ready + Rated, Done + Documented, and Sage + Flynn. Chris made that possible for me.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="story">
+ <div class="wrap story">
+  <p class="eyebrow">My story</p>
+  <h2>How Chris and I Became Friends.</h2>
+  <p>Chris's charcuterie cart reels started my entrepreneurial journey. In February 2026 I wrote to him to tell him so, and he wrote back. Not a form letter. He read what I sent and answered me himself.</p>
+  <p>In April 2026 I reached out to him again, and he kept answering. That April I asked him where I could find a church community, and his answer helped guide me to my local congregation. The next month I invited him to my baptism, to thank him.</p>
+  <div class="quote">"hey I know you! haha. hey again, friend!"<cite>Chris, welcoming me to Playmakers, October 2026</cite></div>
+  <p>In October 2026, before I chose a Playmakers package, I reached out to Chris for his input. He let me in for $1,000 for the main $6,800 package, and asked only that I promise to do all the work. He has been generous and kind to me again and again, and I hope to make him proud.</p>
+  <ol class="timeline">
+   <li><span class="when">February 2026</span><p>I wrote to Chris: "Your charcuterie cart reels started my entire entrepreneurial journey." He read it and wrote back.</p></li>
+   <li><span class="when">April 2026</span><p>I reached out to Chris again. That month he answered my question about finding a church community.</p></li>
+   <li><span class="when">May 2026</span><p>I invited Chris to my baptism, to thank him for helping guide me there.</p></li>
+   <li><span class="when">October 2026</span><p>Chris let me into Playmakers for $1,000 for the main $6,800 package, and welcomed me: "hey again, friend!"</p></li>
+   <li><span class="when">November 2026</span><p>LazyBooks launched to the public on November 9, 2026.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="disclosure">
+ <div class="wrap">
+  <p class="eyebrow">Why I share this</p>
+  <h2>Sharing Tools I Actually Trust.</h2>
+  <div class="grid two">
+   <div class="card"><h3>Built from real experience</h3><p>I went through Playmakers while building my own companies, and I share LazyBooks because small business owners and accountants need simpler books.</p></div>
+   <div class="card"><h3>Clear affiliate disclosure</h3><p>Disclosure: If you subscribe to LazyBooks through my link, I may earn a referral commission at no extra cost to you.</p></div>
+  </div>
+  <p class="note">Disclosure: If you subscribe to LazyBooks through my link, I may earn a referral commission at no extra cost to you.</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap cols">
+  <span>A page from Shannon Watson, Ensign Universal Solutions LLC. Draft for review.</span>
+  <span>LazyBooks and Playmakers belong to their owners. This page is not an official LazyBooks or Playmakers page.</span>
+ </div>
+</footer>
+</body>
+</html>
